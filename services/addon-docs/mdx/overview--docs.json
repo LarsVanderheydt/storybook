@@ -1,0 +1,17 @@
+{
+  "components": {
+    "overview--docs": {
+      "id": "overview--docs",
+      "name": "overview--docs",
+      "docs": {
+        "overview--docs": {
+          "id": "overview--docs",
+          "name": "Docs",
+          "path": "./src/Overview.mdx",
+          "title": "Overview",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { CoreOverview } from '../.storybook/docs/CoreOverview';\n\n<Meta title=\"Overview\" />\n\n<CoreOverview />\n"
+        }
+      }
+    }
+  }
+}

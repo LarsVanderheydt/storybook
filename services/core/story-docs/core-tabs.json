@@ -1,0 +1,200 @@
+{
+  "components": {
+    "core-tabs": {
+      "id": "core-tabs",
+      "name": "Tabs",
+      "path": "./src/core/Tabs/Tabs.stories.tsx",
+      "import": "import { Card, ModeSplit, Table, Tabs } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-tabs--default": {
+          "id": "core-tabs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Tabs\n    aria-label=\"Project sections\"\n    onValueChange={fn()}\n    items={[\n        OVERVIEW_ITEM,\n        {\n            value: 'integrations',\n            label: 'Integrations',\n            panel: 'Connected services.',\n            disabled: true,\n        },\n        COMPONENTS_ITEM,\n        { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n        {\n            value: 'versions',\n            label: 'Versions',\n            panel: 'Released versions.',\n        },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Project sections\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        OVERVIEW_ITEM,\n        {\n            value: 'integrations',\n            label: 'Integrations',\n            panel: 'Connected services.',\n            disabled: true,\n        },\n        COMPONENTS_ITEM,\n        { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n        {\n            value: 'versions',\n            label: 'Versions',\n            panel: 'Released versions.',\n        },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "onValueChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS_ITEM` could not be resolved statically."
+        },
+        "core-tabs--long-content": {
+          "id": "core-tabs--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Tabs {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Tabs {...properties} />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS` could not be resolved statically."
+        },
+        "core-tabs--narrow-viewport": {
+          "id": "core-tabs--narrow-viewport",
+          "name": "Narrow Viewport",
+          "snippet": "const NarrowViewport = () => (\n  <Tabs\n    aria-label=\"Project sections\"\n    onValueChange={fn()}\n    items={[\n        OVERVIEW_ITEM,\n        {\n            value: 'components',\n            label: 'Components with no photo in place',\n            panel: COMPONENTS,\n        },\n        { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n        { value: 'versions', label: 'Versions', panel: 'Released versions.' },\n        {\n            value: 'integrations',\n            label: 'Integrations',\n            panel: 'Connected services.',\n        },\n    ]}\n  />\n);",
+          "template": [
+            "const NarrowViewport = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Project sections\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        OVERVIEW_ITEM,\n        {\n            value: 'components',\n            label: 'Components with no photo in place',\n            panel: COMPONENTS,\n        },\n        { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n        { value: 'versions', label: 'Versions', panel: 'Released versions.' },\n        {\n            value: 'integrations',\n            label: 'Integrations',\n            panel: 'Connected services.',\n        },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "onValueChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS` could not be resolved statically."
+        },
+        "core-tabs--reduced-motion": {
+          "id": "core-tabs--reduced-motion",
+          "name": "Reduced Motion",
+          "snippet": "const ReducedMotion = () => (\n  <Tabs\n    aria-label=\"Project sections\"\n    onValueChange={fn()}\n    items={[\n        OVERVIEW_ITEM,\n        {\n            value: 'integrations',\n            label: 'Integrations',\n            panel: 'Connected services.',\n            disabled: true,\n        },\n        COMPONENTS_ITEM,\n        { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n        {\n            value: 'versions',\n            label: 'Versions',\n            panel: 'Released versions.',\n        },\n    ]}\n  />\n);",
+          "template": [
+            "const ReducedMotion = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Project sections\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        OVERVIEW_ITEM,\n        {\n            value: 'integrations',\n            label: 'Integrations',\n            panel: 'Connected services.',\n            disabled: true,\n        },\n        COMPONENTS_ITEM,\n        { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n        {\n            value: 'versions',\n            label: 'Versions',\n            panel: 'Released versions.',\n        },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "onValueChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS_ITEM` could not be resolved statically."
+        },
+        "core-tabs--all-parts": {
+          "id": "core-tabs--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n  <Tabs\n    aria-label=\"Project sections\"\n    onValueChange={fn()}\n    items={[OVERVIEW_ITEM, COMPONENTS_ITEM]}\n  />\n);",
+          "template": [
+            "const AllParts = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Project sections\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[OVERVIEW_ITEM, COMPONENTS_ITEM]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "onValueChange",
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS_ITEM` could not be resolved statically."
+        },
+        "core-tabs--both-modes": {
+          "id": "core-tabs--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => (\n    <ModeSplit>\n        <Tabs\n            aria-label=\"Project sections\"\n            items={[\n                OVERVIEW_ITEM,\n                COMPONENTS_ITEM,\n                { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n                {\n                    value: 'versions',\n                    label: 'Versions',\n                    panel: 'Released versions.',\n                },\n            ]}\n        />\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = () => (\n    <ModeSplit>\n        <Tabs\n            aria-label=\"Project sections\"\n            items={[\n                OVERVIEW_ITEM,\n                COMPONENTS_ITEM,\n                { value: 'notes', label: 'Notes', panel: 'Team notes.' },\n                {\n                    value: 'versions',\n                    label: 'Versions',\n                    panel: 'Released versions.',\n                },\n            ]}\n        />\n    </ModeSplit>\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS_ITEM` could not be resolved statically."
+        },
+        "core-tabs--in-context": {
+          "id": "core-tabs--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <SpringHarvest />\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <SpringHarvest />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `OVERVIEW_ITEM`, `COMPONENTS_ITEM` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

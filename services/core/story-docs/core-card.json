@@ -1,0 +1,232 @@
+{
+  "components": {
+    "core-card": {
+      "id": "core-card",
+      "name": "Card",
+      "path": "./src/core/Card/Card.stories.tsx",
+      "import": "import { Alert, Button, Card, Link, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-card--default": {
+          "id": "core-card--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Card\n    title=\"Best sellers\"\n    question=\"Which plants left the shelves first in the shops of this town?\"\n    foot=\"Counted 12 minutes ago\"\n  >\n    Fern, Moss and Ivy make up 54 % of all sales.\n  </Card>\n);",
+          "template": [
+            "const Default = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Best sellers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "question",
+              "text": "\n    question=\"Which plants left the shelves first in the shops of this town?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "foot",
+              "text": "\n    foot=\"Counted 12 minutes ago\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "question",
+                "foot",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Fern, Moss and Ivy make up 54 % of all sales.",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "core-card--with-action": {
+          "id": "core-card--with-action",
+          "name": "With Action",
+          "snippet": "const WithAction = () => (\n  <Card\n    title=\"Best sellers\"\n    question=\"Which plants left the shelves first in the shops of this town?\"\n    foot=\"Counted 12 minutes ago\"\n    action={<Button variant=\"ghost\">Export</Button>}\n  >\n    Fern, Moss and Ivy make up 54 % of all sales.\n  </Card>\n);",
+          "template": [
+            "const WithAction = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Best sellers\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "question",
+              "text": "\n    question=\"Which plants left the shelves first in the shops of this town?\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "foot",
+              "text": "\n    foot=\"Counted 12 minutes ago\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"ghost\">Export</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "question",
+                "foot",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Fern, Moss and Ivy make up 54 % of all sales.",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "core-card--body-only": {
+          "id": "core-card--body-only",
+          "name": "Body Only",
+          "snippet": "const BodyOnly = () => (\n  <Card title={undefined} question={undefined} foot={undefined}>\n    Occupied 74 %\n  </Card>\n);",
+          "template": [
+            "const BodyOnly = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "question",
+              "text": " question={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "foot",
+              "text": " foot={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "question",
+                "foot",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Occupied 74 %",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "core-card--empty": {
+          "id": "core-card--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Card title=\"Deliveries\" question={undefined} foot={undefined}>\n    <span style={{ color: 'var(--ui-text-3)' }}>\n        No deliveries this week.\n    </span>\n  </Card>\n);",
+          "template": [
+            "const Empty = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Deliveries\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "question",
+              "text": " question={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "foot",
+              "text": " foot={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "question",
+                "foot",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <span style={{ color: 'var(--ui-text-3)' }}>\n        No deliveries this week.\n    </span>",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "core-card--long-content": {
+          "id": "core-card--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Card {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Card {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-card--both-modes": {
+          "id": "core-card--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{defaultCard}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{defaultCard}</ModeSplit>;"
+          ]
+        },
+        "core-card--in-context": {
+          "id": "core-card--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <h4 style={{ margin: 0, fontSize: 16 }}>Overview</h4>\n        <div style={KPIS}>\n            {KPI_VALUES.map(([label, value]) => (\n                <Card key={label}>\n                    <span style={KPI_LABEL}>{label}</span>\n                    <span style={KPI_VALUE}>{value}</span>\n                </Card>\n            ))}\n        </div>\n        <div style={GRID}>\n            <Card\n                title=\"Best sellers\"\n                question=\"Which plants left the shelves first in the shops of this town?\"\n                action={<Button variant=\"ghost\">Export</Button>}\n                foot={\n                    <>\n                        <span>Counted 12 minutes ago</span>\n                        <Link href=\"#history\" variant=\"standalone\">\n                            Open history\n                        </Link>\n                    </>\n                }\n            >\n                <ul style={LIST}>\n                    {TOP.map(([name, count], index) => (\n                        <li\n                            key={name}\n                            style={{\n                                ...ROW,\n                                borderTop:\n                                    index === 0\n                                        ? undefined\n                                        : '1px solid var(--ui-line)',\n                            }}\n                        >\n                            {name}\n                            <span style={NUMBER}>{count}</span>\n                        </li>\n                    ))}\n                </ul>\n            </Card>\n            <Card\n                title={LONG_TITLE}\n                question=\"Which drawing shows where this bench stands?\"\n            >\n                {LONG_PATH}\n            </Card>\n            <Card title=\"Deliveries\">\n                <span style={{ color: 'var(--ui-text-3)' }}>\n                    No deliveries this week.\n                </span>\n            </Card>\n            <Card title=\"Import\">\n                <Alert variant=\"bad\" title=\"Import stopped\">\n                    One file in commit b81d06e could not be parsed. Open the\n                    log, then retry.\n                </Alert>\n            </Card>\n        </div>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <h4 style={{ margin: 0, fontSize: 16 }}>Overview</h4>\n        <div style={KPIS}>\n            {KPI_VALUES.map(([label, value]) => (\n                <Card key={label}>\n                    <span style={KPI_LABEL}>{label}</span>\n                    <span style={KPI_VALUE}>{value}</span>\n                </Card>\n            ))}\n        </div>\n        <div style={GRID}>\n            <Card\n                title=\"Best sellers\"\n                question=\"Which plants left the shelves first in the shops of this town?\"\n                action={<Button variant=\"ghost\">Export</Button>}\n                foot={\n                    <>\n                        <span>Counted 12 minutes ago</span>\n                        <Link href=\"#history\" variant=\"standalone\">\n                            Open history\n                        </Link>\n                    </>\n                }\n            >\n                <ul style={LIST}>\n                    {TOP.map(([name, count], index) => (\n                        <li\n                            key={name}\n                            style={{\n                                ...ROW,\n                                borderTop:\n                                    index === 0\n                                        ? undefined\n                                        : '1px solid var(--ui-line)',\n                            }}\n                        >\n                            {name}\n                            <span style={NUMBER}>{count}</span>\n                        </li>\n                    ))}\n                </ul>\n            </Card>\n            <Card\n                title={LONG_TITLE}\n                question=\"Which drawing shows where this bench stands?\"\n            >\n                {LONG_PATH}\n            </Card>\n            <Card title=\"Deliveries\">\n                <span style={{ color: 'var(--ui-text-3)' }}>\n                    No deliveries this week.\n                </span>\n            </Card>\n            <Card title=\"Import\">\n                <Alert variant=\"bad\" title=\"Import stopped\">\n                    One file in commit b81d06e could not be parsed. Open the\n                    log, then retry.\n                </Alert>\n            </Card>\n        </div>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

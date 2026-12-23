@@ -1,0 +1,142 @@
+{
+  "components": {
+    "core-alert": {
+      "id": "core-alert",
+      "name": "Alert",
+      "path": "./src/core/Alert/Alert.stories.tsx",
+      "import": "import { Alert, Badge, Button, Link, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-alert--variants": {
+          "id": "core-alert--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => variantStack;",
+          "template": [
+            "const Variants = () => variantStack;"
+          ]
+        },
+        "core-alert--info": {
+          "id": "core-alert--info",
+          "name": "Info",
+          "snippet": "const Info = () => (\n  <Alert variant=\"info\">\n    The build ran against the last commit.\n  </Alert>\n);",
+          "template": [
+            "const Info = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The build ran against the last commit.",
+              "space": "\n    "
+            },
+            "\n  </Alert>\n);"
+          ]
+        },
+        "core-alert--ok": {
+          "id": "core-alert--ok",
+          "name": "Ok",
+          "snippet": "const Ok = () => <Alert variant=\"ok\">Every greenhouse has been watered.</Alert>;",
+          "template": [
+            "const Ok = () => <Alert",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Every greenhouse has been watered."
+            },
+            "</Alert>;"
+          ]
+        },
+        "core-alert--with-title": {
+          "id": "core-alert--with-title",
+          "name": "With Title",
+          "snippet": "const WithTitle = () => (\n  <Alert variant=\"warn\" title=\"Please check\">\n    Two orders use an expired address.\n  </Alert>\n);",
+          "template": [
+            "const WithTitle = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"warn\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Please check\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Two orders use an expired address.",
+              "space": "\n    "
+            },
+            "\n  </Alert>\n);"
+          ]
+        },
+        "core-alert--variants-both-modes": {
+          "id": "core-alert--variants-both-modes",
+          "name": "Variants Both Modes",
+          "snippet": "const VariantsBothModes = () => <ModeSplit>{variantStack}</ModeSplit>;",
+          "template": [
+            "const VariantsBothModes = () => <ModeSplit>{variantStack}</ModeSplit>;"
+          ]
+        },
+        "core-alert--in-context": {
+          "id": "core-alert--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <nav style={NAV} aria-label=\"Sections\">\n            <span style={NAV_ITEM}>Orders</span>\n            <span style={NAV_CURRENT} aria-current=\"page\">\n                Deliveries\n            </span>\n            <span style={NAV_ITEM}>Plants</span>\n            <span style={NAV_ITEM}>Opening hours</span>\n        </nav>\n        <section style={SCREEN_BODY}>\n            <div style={HEAD}>\n                <h4 style={{ margin: 0, fontSize: 16 }}>plant-shop</h4>\n                <span style={{ color: 'var(--ui-text-3)' }}>Import</span>\n                <Badge variant=\"warn\">Paused</Badge>\n                <span style={{ flex: 1 }} />\n                <Button variant=\"primary\">Retry import</Button>\n            </div>\n            <Alert variant=\"bad\" title=\"Import stopped\">\n                {`One file in commit b81d06e (\"Add opening hours to the footer\") could not be parsed: ${LONG_PATH}. `}\n                <Link href=\"#log\">Open the log</Link>\n            </Alert>\n            <dl style={FACTS}>\n                <dt style={{ color: 'var(--ui-text-3)' }}>\n                    Last full import\n                </dt>\n                <dd style={{ margin: 0 }}>\n                    Spring bulbs, from the hill road greenhouse · 2 hours\n                    ago\n                </dd>\n                <dt style={{ color: 'var(--ui-text-3)' }}>\n                    Photos in the queue\n                </dt>\n                <dd style={{ margin: 0 }}>14</dd>\n            </dl>\n            <div style={{ borderTop: '1px solid var(--ui-line)' }}>\n                <div style={ROW}>\n                    <span>Photos imported</span>\n                    <span style={NUMBER}>1 750</span>\n                </div>\n                <div style={ROW}>\n                    <span>Photos without a name</span>\n                    <span style={NUMBER}>64</span>\n                </div>\n            </div>\n        </section>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <nav style={NAV} aria-label=\"Sections\">\n            <span style={NAV_ITEM}>Orders</span>\n            <span style={NAV_CURRENT} aria-current=\"page\">\n                Deliveries\n            </span>\n            <span style={NAV_ITEM}>Plants</span>\n            <span style={NAV_ITEM}>Opening hours</span>\n        </nav>\n        <section style={SCREEN_BODY}>\n            <div style={HEAD}>\n                <h4 style={{ margin: 0, fontSize: 16 }}>plant-shop</h4>\n                <span style={{ color: 'var(--ui-text-3)' }}>Import</span>\n                <Badge variant=\"warn\">Paused</Badge>\n                <span style={{ flex: 1 }} />\n                <Button variant=\"primary\">Retry import</Button>\n            </div>\n            <Alert variant=\"bad\" title=\"Import stopped\">\n                {`One file in commit b81d06e (\"Add opening hours to the footer\") could not be parsed: ${LONG_PATH}. `}\n                <Link href=\"#log\">Open the log</Link>\n            </Alert>\n            <dl style={FACTS}>\n                <dt style={{ color: 'var(--ui-text-3)' }}>\n                    Last full import\n                </dt>\n                <dd style={{ margin: 0 }}>\n                    Spring bulbs, from the hill road greenhouse · 2 hours\n                    ago\n                </dd>\n                <dt style={{ color: 'var(--ui-text-3)' }}>\n                    Photos in the queue\n                </dt>\n                <dd style={{ margin: 0 }}>14</dd>\n            </dl>\n            <div style={{ borderTop: '1px solid var(--ui-line)' }}>\n                <div style={ROW}>\n                    <span>Photos imported</span>\n                    <span style={NUMBER}>1 750</span>\n                </div>\n                <div style={ROW}>\n                    <span>Photos without a name</span>\n                    <span style={NUMBER}>64</span>\n                </div>\n            </div>\n        </section>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

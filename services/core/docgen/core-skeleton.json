@@ -1,0 +1,204 @@
+{
+  "components": {
+    "core-skeleton": {
+      "id": "core-skeleton",
+      "path": "./src/core/Skeleton/Skeleton.stories.tsx",
+      "name": "Skeleton",
+      "description": "Loading placeholder sized like the content it stands in for. `block` is one\nbox of `width` by `height` (CSS lengths; defaults to full width, 4rem high);\n`text` is `lines` rows at the font height, the last one shorter. Decorative\nand `aria-hidden` unless a non-empty `label` is given, which makes it a polite\n`role=\"status\"` with that accessible name. The shimmer is static under\n`prefers-reduced-motion`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Skeleton",
+        "exportName": "Skeleton",
+        "filePath": "src/core/Skeleton/Skeleton.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"block\" | \"text\"",
+              "value": [
+                {
+                  "value": "\"block\""
+                },
+                {
+                  "value": "\"text\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'block'"
+            },
+            "parent": {
+              "name": "SkeletonProperties",
+              "fileName": "src/core/Skeleton/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Skeleton/Skeleton.tsx"
+              }
+            ]
+          },
+          "lines": {
+            "name": "lines",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Rows of the `text` shape, clamped to at least one; a non-finite count is one.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "SkeletonProperties",
+              "fileName": "src/core/Skeleton/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Skeleton/Skeleton.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A CSS length; the host's width caps it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProperties",
+              "fileName": "src/core/Skeleton/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Skeleton/Skeleton.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A CSS length: the height of the content it stands in for.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProperties",
+              "fileName": "src/core/Skeleton/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Skeleton/Skeleton.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "\"Loading <the thing>\"; makes it a polite `role=\"status\"`. Empty counts as none.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SkeletonProperties",
+              "fileName": "src/core/Skeleton/Skeleton.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Skeleton/Skeleton.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"block\" | \"text\"",
+            "name": "enum",
+            "value": [
+              "block",
+              "text"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"block\" | \"text\""
+            },
+            "defaultValue": {
+              "summary": "'block'"
+            }
+          }
+        },
+        "lines": {
+          "name": "lines",
+          "description": "Rows of the `text` shape, clamped to at least one; a non-finite count is one.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "A CSS length; the host's width caps it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "A CSS length: the height of the content it stands in for.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "\"Loading <the thing>\"; makes it a polite `role=\"status\"`. Empty counts as none.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

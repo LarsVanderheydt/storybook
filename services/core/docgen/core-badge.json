@@ -1,0 +1,94 @@
+{
+  "components": {
+    "core-badge": {
+      "id": "core-badge",
+      "path": "./src/core/Badge/Badge.stories.tsx",
+      "name": "Badge",
+      "description": "A static status label; its meaning is in the text, the dot is decoration.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Badge",
+        "exportName": "Badge",
+        "filePath": "src/core/Badge/Badge.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"ok\" | \"warn\" | \"bad\" | \"info\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"bad\""
+                },
+                {
+                  "value": "\"info\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'neutral'"
+            },
+            "parent": {
+              "name": "BadgeProperties",
+              "fileName": "src/core/Badge/Badge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Badge/Badge.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 275
+          }
+        ]
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"ok\" | \"warn\" | \"bad\" | \"info\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "ok",
+              "warn",
+              "bad",
+              "info"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"ok\" | \"warn\" | \"bad\" | \"info\""
+            },
+            "defaultValue": {
+              "summary": "'neutral'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

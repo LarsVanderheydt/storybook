@@ -1,0 +1,122 @@
+{
+  "components": {
+    "core-keyvalue": {
+      "id": "core-keyvalue",
+      "path": "./src/core/KeyValue/KeyValue.stories.tsx",
+      "name": "KeyValue",
+      "description": "The facts about one thing as label and value rows: a `dl` with one `div`\nper pair, values in the number font, right-aligned. Empty `items` renders\nnothing, since an empty `dl` carries no meaning; the host owns any empty\nline.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "KeyValue",
+        "exportName": "KeyValue",
+        "filePath": "src/core/KeyValue/KeyValue.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "readonly KeyValueItem[]",
+              "element": {
+                "name": "KeyValueItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KeyValueProperties",
+              "fileName": "src/core/KeyValue/KeyValue.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/KeyValue/KeyValue.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"rows\" | \"inline\"",
+              "value": [
+                {
+                  "value": "\"rows\""
+                },
+                {
+                  "value": "\"inline\""
+                }
+              ]
+            },
+            "description": "`rows` (default): label left, value right, one row each. `inline`:\npairs in a wrapping row, label above value, for 2–5 short facts about\none record.",
+            "defaultValue": {
+              "value": "'rows'"
+            },
+            "parent": {
+              "name": "KeyValueProperties",
+              "fileName": "src/core/KeyValue/KeyValue.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/KeyValue/KeyValue.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly KeyValueItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "KeyValueItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly KeyValueItem[]"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "`rows` (default): label left, value right, one row each. `inline`:\npairs in a wrapping row, label above value, for 2–5 short facts about\none record.",
+          "type": {
+            "required": false,
+            "raw": "\"rows\" | \"inline\"",
+            "name": "enum",
+            "value": [
+              "rows",
+              "inline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"rows\" | \"inline\""
+            },
+            "defaultValue": {
+              "summary": "'rows'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

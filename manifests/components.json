@@ -1,0 +1,408 @@
+{
+  "v": 1,
+  "components": {
+    "core-alert": {
+      "id": "core-alert",
+      "name": "Alert",
+      "description": "Inline message box. `bad` and `warn` use `role=\"alert\"` so assistive tech\ninterrupts; `info` and `ok` use the polite `role=\"status\"` since they need\nno immediate action.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-alert.json#/components/core-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-alert.json#/components/core-alert"
+      },
+      "docs": {
+        "core-alert--docs": {
+          "id": "core-alert--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-alert.json#/components/core-alert/docs/core-alert--docs"
+          },
+          "summary": "## In context ## Anatomy ## Variants ## Choosing a variant ## When to use ## Content ## Ac..."
+        }
+      }
+    },
+    "core-badge": {
+      "id": "core-badge",
+      "name": "Badge",
+      "description": "A static status label; its meaning is in the text, the dot is decoration.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-badge.json#/components/core-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-badge.json#/components/core-badge"
+      },
+      "docs": {
+        "core-badge--docs": {
+          "id": "core-badge--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-badge.json#/components/core-badge/docs/core-badge--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-button": {
+      "id": "core-button",
+      "name": "Button",
+      "description": "A native button, `type=\"button\"` unless given; `focusableWhenDisabled` keeps a disabled one in the tab order with `aria-disabled` instead of native `disabled`. A disabled one carries `data-disabled` and calls none of its click, pointer, mouse-down or key handlers. Text children sit in `.ui-btn__label`, which truncates on one line; an element child such as an icon sits beside it in `.ui-btn__icon`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-button.json#/components/core-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-button.json#/components/core-button"
+      },
+      "docs": {
+        "core-button--docs": {
+          "id": "core-button--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-button.json#/components/core-button/docs/core-button--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-card": {
+      "id": "core-card",
+      "name": "Card",
+      "description": "A flat surface grouping related content. The head renders when `title` or\n`action` is set; without either the card is the body alone, as a KPI tile.\nA `section` with no accessible name, so a page of cards is not a page of\nregions; pass `aria-labelledby` to make one a region.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-card.json#/components/core-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-card.json#/components/core-card"
+      },
+      "docs": {
+        "core-card--docs": {
+          "id": "core-card--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-card.json#/components/core-card/docs/core-card--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-chip": {
+      "id": "core-chip",
+      "name": "Chip",
+      "description": "A pill for a tag, a kind or an applied filter. Passing `onRemove` adds a\nreal button named \"Remove \" plus the label; without it the chip is display-only\ntext with no focus stop.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-chip.json#/components/core-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-chip.json#/components/core-chip"
+      },
+      "docs": {
+        "core-chip--docs": {
+          "id": "core-chip--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-chip.json#/components/core-chip/docs/core-chip--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-collapsible": {
+      "id": "core-collapsible",
+      "name": "Collapsible",
+      "description": "A native disclosure: a `details` whose `summary` the user opens to show the\nbody. The open state is the browser's; React mirrors it only so `lazy` can\nmount the body on open.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-collapsible.json#/components/core-collapsible"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-collapsible.json#/components/core-collapsible"
+      },
+      "docs": {
+        "core-collapsible--docs": {
+          "id": "core-collapsible--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-collapsible.json#/components/core-collapsible/docs/core-collapsible--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-field": {
+      "id": "core-field",
+      "name": "Field",
+      "description": "A label, a control, an optional hint and error; `disabled` and `error` set `data-disabled` and `data-invalid` on the root and every part.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-field.json#/components/core-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-field.json#/components/core-field"
+      },
+      "docs": {
+        "core-field--docs": {
+          "id": "core-field--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-field.json#/components/core-field/docs/core-field--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-input": {
+      "id": "core-input",
+      "name": "Input",
+      "description": "A native text input; inside a `Field` it takes the Field's id, disabled and invalid state, and is described by the caller's ids, then the field's hint and error.\nThe frame and the invalid mark always render, so clearing an error does not remount the input and drop focus; the mark is aria-hidden, and Field's words carry the state.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-input.json#/components/core-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-input.json#/components/core-input"
+      },
+      "docs": {
+        "core-input--docs": {
+          "id": "core-input--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-input.json#/components/core-input/docs/core-input--docs"
+          },
+          "summary": "## In context ## Anatomy ## Leading glyph A lone filter carries a search glyph in `leading..."
+        }
+      }
+    },
+    "core-keyvalue": {
+      "id": "core-keyvalue",
+      "name": "KeyValue",
+      "description": "The facts about one thing as label and value rows: a `dl` with one `div`\nper pair, values in the number font, right-aligned. Empty `items` renders\nnothing, since an empty `dl` carries no meaning; the host owns any empty\nline.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-keyvalue.json#/components/core-keyvalue"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-keyvalue.json#/components/core-keyvalue"
+      },
+      "docs": {
+        "core-keyvalue--docs": {
+          "id": "core-keyvalue--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-keyvalue.json#/components/core-keyvalue/docs/core-keyvalue--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant `layout=\"inline\"`: the facts ..."
+        }
+      }
+    },
+    "core-link": {
+      "id": "core-link",
+      "name": "Link",
+      "description": "A native anchor in the theme's accent ink. Font, size and weight come from\nthe text around it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-link.json#/components/core-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-link.json#/components/core-link"
+      },
+      "docs": {
+        "core-link--docs": {
+          "id": "core-link--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-link.json#/components/core-link/docs/core-link--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-meter": {
+      "id": "core-meter",
+      "name": "Meter",
+      "description": "How a whole splits into parts: one flat bar of N segments, each as wide as\nits share of the sum, and a legend of swatch, label, count and share under\nit. The bar is decorative (`aria-hidden`); the legend list carries every\nnumber, and the `figure` takes `label` as its name. A zero segment keeps a\n1px sliver in the bar and its legend item, with no share.\n\n`layout=\"compact\"` is the bar alone, as shares of `total`. All of it is\n`aria-hidden`: the table cell around it prints the count and the share.\nIt renders spans, so it is valid inside a cell's own `span`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-meter.json#/components/core-meter"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-meter.json#/components/core-meter"
+      },
+      "docs": {
+        "core-meter--docs": {
+          "id": "core-meter--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-meter.json#/components/core-meter/docs/core-meter--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## Compact in a table cell ##..."
+        }
+      }
+    },
+    "core-progress": {
+      "id": "core-progress",
+      "name": "Progress",
+      "description": "A task's progress as a `role=\"progressbar\"`: the label and the percent on\none line, a flat track under both. A number `value` is clamped to 0–100\nand fills the track to it; `null`, no `value` or a non-finite number\nslides a segment across with no `aria-valuenow`. Every part carries the\nstatus as `data-progressing`, `data-complete` or `data-indeterminate`,\nwhich the CSS reads. `layout=\"inline\"` puts label and track on one line and\nleaves the visible percent out; `aria-valuetext` still says it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-progress.json#/components/core-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-progress.json#/components/core-progress"
+      },
+      "docs": {
+        "core-progress--docs": {
+          "id": "core-progress--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-progress.json#/components/core-progress/docs/core-progress--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-segmentedcontrol": {
+      "id": "core-segmentedcontrol",
+      "name": "SegmentedControl",
+      "description": "A single choice from a few options, drawn as a row of buttons inside one\nneutral edge: the WAI-ARIA radio group pattern, hand-built. The root is a\n`radiogroup` named by `label`; each option a `button role=\"radio\"`. Only\nthe checked option is a Tab stop (the first enabled one when none is\nchecked); the arrow keys move focus and check, wrapping, Home and End go to\nthe ends, and Space checks; in a right-to-left context Left and Right swap.\nIt filters one view; it is not Tabs (no panels). In development it warns\nonce when two options share a value.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-segmentedcontrol.json#/components/core-segmentedcontrol"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-segmentedcontrol.json#/components/core-segmentedcontrol"
+      },
+      "docs": {
+        "core-segmentedcontrol--docs": {
+          "id": "core-segmentedcontrol--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-segmentedcontrol.json#/components/core-segmentedcontrol/docs/core-segmentedcontrol--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-skeleton": {
+      "id": "core-skeleton",
+      "name": "Skeleton",
+      "description": "Loading placeholder sized like the content it stands in for. `block` is one\nbox of `width` by `height` (CSS lengths; defaults to full width, 4rem high);\n`text` is `lines` rows at the font height, the last one shorter. Decorative\nand `aria-hidden` unless a non-empty `label` is given, which makes it a polite\n`role=\"status\"` with that accessible name. The shimmer is static under\n`prefers-reduced-motion`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-skeleton.json#/components/core-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-skeleton.json#/components/core-skeleton"
+      },
+      "docs": {
+        "core-skeleton--docs": {
+          "id": "core-skeleton--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-skeleton.json#/components/core-skeleton/docs/core-skeleton--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-stat": {
+      "id": "core-stat",
+      "name": "Stat",
+      "description": "One headline figure on a flat tile: the label, the value with an optional\nbadge beside it, the delta and hint on one line, then `children`. The row is\nalways rendered so a tile with no value keeps its neighbours' height.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-stat.json#/components/core-stat"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-stat.json#/components/core-stat"
+      },
+      "docs": {
+        "core-stat--docs": {
+          "id": "core-stat--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-stat.json#/components/core-stat/docs/core-stat--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-table": {
+      "id": "core-table",
+      "name": "PlantTable",
+      "description": "A semantic table in a labelled scroll region: optional column group\nheaders, row groups, a row header column, sortable headers and numeric\ncolumns with muted zeros. The region is a Tab stop only while it scrolls.\nTable never sorts: the caller passes rows in order and gets the next sort\nthrough `onSortChange`. With `rowCap`, the first rows show until Show all\nis pressed, which then moves focus to the first revealed row header; a\nnew React `key` caps the table again.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-table.json#/components/core-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-table.json#/components/core-table"
+      },
+      "docs": {
+        "core-table--docs": {
+          "id": "core-table--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-table.json#/components/core-table/docs/core-table--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-tabs": {
+      "id": "core-tabs",
+      "name": "Tabs",
+      "description": "The WAI-ARIA tabs pattern, built by hand: a tablist with a roving Tab stop, Left/Right/Home/End focus moves, manual activation, and only the selected tab's panel mounted.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-tabs.json#/components/core-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-tabs.json#/components/core-tabs"
+      },
+      "docs": {
+        "core-tabs--docs": {
+          "id": "core-tabs--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-tabs.json#/components/core-tabs/docs/core-tabs--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-toggle": {
+      "id": "core-toggle",
+      "name": "Toggle",
+      "description": "A `<button role=\"switch\">` inside its label, which makes the whole row clickable and names it. `checked` controls it; without it the switch keeps its own state from `defaultChecked`. The switch and its thumb carry `data-checked` or `data-unchecked`, and `data-disabled`, which the CSS reads. `describedBy` is the id of the element that explains the switch; a disabled switch with one stays in the tab order (aria-disabled, so it still cannot be flipped), where a disabled switch without one leaves the tab order. With a `name`, a hidden input submits `on` while the switch is checked and enabled, as a checkbox would, and a form reset returns an uncontrolled switch to `defaultChecked`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-toggle.json#/components/core-toggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-toggle.json#/components/core-toggle"
+      },
+      "docs": {
+        "core-toggle--docs": {
+          "id": "core-toggle--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-toggle.json#/components/core-toggle/docs/core-toggle--docs"
+          },
+          "summary": "## In context ## Anatomy ## Both modes ## Choosing a variant ## When to use ## Content ## ..."
+        }
+      }
+    },
+    "core-uiprovider": {
+      "id": "core-uiprovider",
+      "name": "UiProvider",
+      "description": "Theme root of an",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-uiprovider.json#/components/core-uiprovider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-uiprovider.json#/components/core-uiprovider"
+      },
+      "docs": {
+        "core-uiprovider--docs": {
+          "id": "core-uiprovider--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/core-uiprovider.json#/components/core-uiprovider/docs/core-uiprovider--docs"
+          },
+          "summary": "## In context ## Anatomy ## Choosing a variant ## When to use ## Content ## Accessibility ..."
+        }
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

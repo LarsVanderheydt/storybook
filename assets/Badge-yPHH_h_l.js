@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{L as t}from"./iframe-ZhRs7Ns5.js";var n,r;function i(){return(i=e((()=>{n=t(),r=({variant:e=`neutral`,...t})=>n.jsx(`span`,{...t,className:`ui-badge ui-badge--${e}`})})))()}export{i as n,r as t};

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "core-uiprovider": {
+      "id": "core-uiprovider",
+      "name": "core-uiprovider",
+      "docs": {
+        "core-uiprovider--docs": {
+          "id": "core-uiprovider--docs",
+          "name": "Docs",
+          "path": "./src/core/UiProvider/UiProvider.mdx",
+          "title": "Core/UiProvider",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as Stories from './UiProvider.stories';\nimport rules from './UiProvider.rules.md?raw';\nimport { DocHeader } from '../../../.storybook/docs/DocHeader';\nimport { RulesSection } from '../../../.storybook/docs/RulesSection';\nimport { Anatomy } from '../../../.storybook/docs/Anatomy';\nimport { ContractTable } from '../../../.storybook/docs/ContractTable';\nimport { Snippets } from '../../../.storybook/docs/Snippets';\n\n<Meta of={Stories} />\n\n<DocHeader rules={rules} />\n\n## In context\n\n<Canvas of={Stories.WithPortal} />\n\n## Anatomy\n\n<Anatomy of={Stories.Default} rules={rules} />\n\n## Choosing a variant\n\n<RulesSection rules={rules} heading=\"Choosing a variant\" />\n\n## When to use\n\n<RulesSection rules={rules} heading=\"When to use\" />\n\n## Content\n\n<RulesSection rules={rules} heading=\"Content\" />\n\n## Accessibility\n\n<RulesSection rules={rules} heading=\"Accessibility\" />\n\n## Props\n\n<Canvas of={Stories.Default} />\n\n<div className=\"crew-docs-scroll\">\n    <Controls of={Stories.Default} />\n</div>\n\n## Related\n\n<RulesSection rules={rules} heading=\"Related\" />\n\n## For agents\n\n<ContractTable rules={rules} />\n\n<Snippets rules={rules} />\n",
+          "summary": "## In context ## Anatomy ## Choosing a variant ## When to use ## Content ## Accessibility ..."
+        }
+      }
+    }
+  }
+}

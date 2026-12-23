@@ -1,0 +1,18 @@
+{
+  "components": {
+    "core-alert": {
+      "id": "core-alert",
+      "name": "core-alert",
+      "docs": {
+        "core-alert--docs": {
+          "id": "core-alert--docs",
+          "name": "Docs",
+          "path": "./src/core/Alert/Alert.mdx",
+          "title": "Core/Alert",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as Stories from './Alert.stories';\nimport rules from './Alert.rules.md?raw';\nimport css from './Alert.css?raw';\nimport { DocHeader } from '../../../.storybook/docs/DocHeader';\nimport { RulesSection } from '../../../.storybook/docs/RulesSection';\nimport { Anatomy } from '../../../.storybook/docs/Anatomy';\nimport { ContrastTable } from '../../../.storybook/docs/ContrastTable';\nimport { HooksTable } from '../../../.storybook/docs/HooksTable';\nimport { ContractTable } from '../../../.storybook/docs/ContractTable';\nimport { Snippets } from '../../../.storybook/docs/Snippets';\n\n<Meta of={Stories} />\n\n<DocHeader rules={rules} />\n\n## In context\n\n<Canvas of={Stories.InContext} />\n\n## Anatomy\n\n<Anatomy of={Stories.WithTitle} rules={rules} />\n\n## Variants\n\n<Canvas of={Stories.VariantsBothModes} sourceState=\"none\" />\n\n## Choosing a variant\n\n<RulesSection rules={rules} heading=\"Choosing a variant\" />\n\n## When to use\n\n<RulesSection rules={rules} heading=\"When to use\" />\n\n## Content\n\n<RulesSection rules={rules} heading=\"Content\" />\n\n## Accessibility\n\n<RulesSection rules={rules} heading=\"Accessibility\" />\n\n<ContrastTable of={Stories.VariantsBothModes} selector=\".ui-alert\" />\n\n## Props\n\n<Canvas of={Stories.Info} />\n\n<div className=\"crew-docs-scroll\">\n  <Controls of={Stories.Info} />\n</div>\n\n## Theming\n\n<HooksTable css={css} />\n\n<RulesSection rules={rules} heading=\"Theming\" />\n\n## Related\n\n<RulesSection rules={rules} heading=\"Related\" />\n\n## For agents\n\n<ContractTable rules={rules} />\n\n<Snippets rules={rules} />\n",
+          "summary": "## In context ## Anatomy ## Variants ## Choosing a variant ## When to use ## Content ## Ac..."
+        }
+      }
+    }
+  }
+}

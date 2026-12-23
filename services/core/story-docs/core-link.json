@@ -1,0 +1,132 @@
+{
+  "components": {
+    "core-link": {
+      "id": "core-link",
+      "name": "Link",
+      "path": "./src/core/Link/Link.stories.tsx",
+      "import": "import { Alert, Card, Link, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-link--default": {
+          "id": "core-link--default",
+          "name": "Default",
+          "snippet": "const Default = (properties) => (\n    <p style={{ margin: 0 }}>\n        One file could not be parsed. <Link {...properties} />\n    </p>\n);",
+          "template": [
+            "const Default = (properties) => (\n    <p style={{ margin: 0 }}>\n        One file could not be parsed. <Link {...properties} />\n    </p>\n);"
+          ]
+        },
+        "core-link--standalone": {
+          "id": "core-link--standalone",
+          "name": "Standalone",
+          "snippet": "const Standalone = () => (\n  <Link href=\"#history\" variant=\"standalone\">\n    Open history\n  </Link>\n);",
+          "template": [
+            "const Standalone = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#history\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"standalone\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Open history",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "core-link--external": {
+          "id": "core-link--external",
+          "name": "External",
+          "snippet": "const External = () => (\n  <Link\n    href=\"https://github.com/acme/plant-shop/pull/83\"\n    variant=\"standalone\"\n    external\n  >\n    PR #83\n  </Link>\n);",
+          "template": [
+            "const External = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"https://github.com/acme/plant-shop/pull/83\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"standalone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": "\n    external",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "external",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    PR #83",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "core-link--long-content": {
+          "id": "core-link--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div style={{ width: 240 }}>\n        One file could not be parsed: <Link {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div style={{ width: 240 }}>\n        One file could not be parsed: <Link {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-link--both-modes": {
+          "id": "core-link--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{everyFill}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{everyFill}</ModeSplit>;"
+          ]
+        },
+        "core-link--in-context": {
+          "id": "core-link--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <h4 style={{ margin: 0, fontSize: 16 }}>Import</h4>\n        <Alert variant=\"warn\">\n            Two greenhouses missed their last watering.{' '}\n            <Link href=\"#behind\">See which</Link>\n        </Alert>\n        <Card\n            title=\"Last build\"\n            foot={\n                <>\n                    <span>Counted 12 minutes ago</span>\n                    <Link href=\"#history\" variant=\"standalone\">\n                        Open history\n                    </Link>\n                </>\n            }\n        >\n            The build ran on the merge of{' '}\n            <Link href={PULL_REQUEST} external>\n                Add opening hours\n            </Link>{' '}\n            and made 12 pages.\n        </Card>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <h4 style={{ margin: 0, fontSize: 16 }}>Import</h4>\n        <Alert variant=\"warn\">\n            Two greenhouses missed their last watering.{' '}\n            <Link href=\"#behind\">See which</Link>\n        </Alert>\n        <Card\n            title=\"Last build\"\n            foot={\n                <>\n                    <span>Counted 12 minutes ago</span>\n                    <Link href=\"#history\" variant=\"standalone\">\n                        Open history\n                    </Link>\n                </>\n            }\n        >\n            The build ran on the merge of{' '}\n            <Link href={PULL_REQUEST} external>\n                Add opening hours\n            </Link>{' '}\n            and made 12 pages.\n        </Card>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

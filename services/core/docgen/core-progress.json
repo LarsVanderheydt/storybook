@@ -1,0 +1,139 @@
+{
+  "components": {
+    "core-progress": {
+      "id": "core-progress",
+      "path": "./src/core/Progress/Progress.stories.tsx",
+      "name": "Progress",
+      "description": "A task's progress as a `role=\"progressbar\"`: the label and the percent on\none line, a flat track under both. A number `value` is clamped to 0–100\nand fills the track to it; `null`, no `value` or a non-finite number\nslides a segment across with no `aria-valuenow`. Every part carries the\nstatus as `data-progressing`, `data-complete` or `data-indeterminate`,\nwhich the CSS reads. `layout=\"inline\"` puts label and track on one line and\nleaves the visible percent out; `aria-valuetext` still says it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Progress",
+        "exportName": "Progress",
+        "filePath": "src/core/Progress/Progress.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The task and its object (\"Uploading plant-shop\"); the visible text and the accessible name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProperties",
+              "fileName": "src/core/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "How far the task has got, 0 to 100; `null` or omitted when the total is unknown.",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "ProgressProperties",
+              "fileName": "src/core/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"stacked\" | \"inline\"",
+              "value": [
+                {
+                  "value": "\"stacked\""
+                },
+                {
+                  "value": "\"inline\""
+                }
+              ]
+            },
+            "description": "`stacked` (default): label and percent over the track. `inline`: label\nand track on one line, with no visible percent, so the label says the\namount (\"18 of 25\").",
+            "defaultValue": {
+              "value": "'stacked'"
+            },
+            "parent": {
+              "name": "ProgressProperties",
+              "fileName": "src/core/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Progress/Progress.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The task and its object (\"Uploading plant-shop\"); the visible text and the accessible name.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "How far the task has got, 0 to 100; `null` or omitted when the total is unknown.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "`stacked` (default): label and percent over the track. `inline`: label\nand track on one line, with no visible percent, so the label says the\namount (\"18 of 25\").",
+          "type": {
+            "required": false,
+            "raw": "\"stacked\" | \"inline\"",
+            "name": "enum",
+            "value": [
+              "stacked",
+              "inline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"stacked\" | \"inline\""
+            },
+            "defaultValue": {
+              "summary": "'stacked'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

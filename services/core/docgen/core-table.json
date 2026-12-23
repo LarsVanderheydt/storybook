@@ -1,0 +1,444 @@
+{
+  "components": {
+    "core-table": {
+      "id": "core-table",
+      "path": "./src/core/Table/Table.stories.tsx",
+      "name": "PlantTable",
+      "description": "A semantic table in a labelled scroll region: optional column group\nheaders, row groups, a row header column, sortable headers and numeric\ncolumns with muted zeros. The region is a Tab stop only while it scrolls.\nTable never sorts: the caller passes rows in order and gets the next sort\nthrough `onSortChange`. With `rowCap`, the first rows show until Show all\nis pressed, which then moves focus to the first revealed row header; a\nnew React `key` caps the table again.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Table",
+        "exportName": "Table",
+        "filePath": "src/core/Table/Table.tsx",
+        "props": {
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "readonly Row[] | undefined",
+              "element": {
+                "name": "Row"
+              }
+            },
+            "description": "Flat rows, already in display order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableRows",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "groups": {
+            "name": "groups",
+            "required": false,
+            "type": {
+              "name": "readonly TableRowGroup<Row>[] | undefined",
+              "element": {
+                "name": "TableRowGroup<Row>"
+              }
+            },
+            "description": "Row groups, one `tbody` each with a `scope=\"rowgroup\"` header row; `rowCap` does not apply.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableRows",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The scroll region's accessible name (\"Table of the projects\").",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "readonly TableColumn<Row>[]",
+              "element": {
+                "name": "TableColumn<Row>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "rowKey": {
+            "name": "rowKey",
+            "required": true,
+            "type": {
+              "name": "(row: Row) => string"
+            },
+            "description": "A row's React key, unique within the table.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "rowHeader": {
+            "name": "rowHeader",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The key of the column whose cells are the row headers (`th scope=\"row\"`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "TableSort"
+            },
+            "description": "The column the caller sorted `rows` by; Table never sorts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "onSortChange": {
+            "name": "onSortChange",
+            "required": false,
+            "type": {
+              "name": "(next: TableSort) => void"
+            },
+            "description": "Called with the next sort when a sortable header is clicked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "rowCap": {
+            "name": "rowCap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Shows only the first `rowCap` flat rows (rounded down) until the Show all button is pressed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "showAllLabel": {
+            "name": "showAllLabel",
+            "required": false,
+            "type": {
+              "name": "(total: number) => string"
+            },
+            "description": "The Show all button's text for `total` rows; defaults to \"Show all 2,571 rows\".",
+            "defaultValue": {
+              "value": "(total: number): string =>\n    `Show all ${GROUPED.format(total)} rows`"
+            },
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "capNote": {
+            "name": "capNote",
+            "required": false,
+            "type": {
+              "name": "(shown: number, total: number) => ReactNode"
+            },
+            "description": "A muted note beside the Show all button (\"Showing 200 of 2,571 plants\"); none by default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          },
+          "zeroMuted": {
+            "name": "zeroMuted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Mutes a numeric cell whose field is `0`; default true.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TableProperties",
+              "fileName": "src/core/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Table/Table.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "Row"
+      },
+      "argTypes": {
+        "rows": {
+          "name": "rows",
+          "description": "Flat rows, already in display order.",
+          "type": {
+            "required": false,
+            "raw": "readonly Row[] | undefined",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Row"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly Row[] | undefined"
+            }
+          }
+        },
+        "groups": {
+          "name": "groups",
+          "description": "Row groups, one `tbody` each with a `scope=\"rowgroup\"` header row; `rowCap` does not apply.",
+          "type": {
+            "required": false,
+            "raw": "readonly TableRowGroup<Row>[] | undefined",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TableRowGroup<Row>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly TableRowGroup<Row>[] | undefined"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The scroll region's accessible name (\"Table of the projects\").",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly TableColumn<Row>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TableColumn<Row>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly TableColumn<Row>[]"
+            }
+          }
+        },
+        "rowKey": {
+          "name": "rowKey",
+          "description": "A row's React key, unique within the table.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(row: Row) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(row: Row) => string"
+            }
+          }
+        },
+        "rowHeader": {
+          "name": "rowHeader",
+          "description": "The key of the column whose cells are the row headers (`th scope=\"row\"`).",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "The column the caller sorted `rows` by; Table never sorts.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TableSort"
+          },
+          "table": {
+            "type": {
+              "summary": "TableSort"
+            }
+          }
+        },
+        "onSortChange": {
+          "name": "onSortChange",
+          "description": "Called with the next sort when a sortable header is clicked.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(next: TableSort) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(next: TableSort) => void"
+            }
+          }
+        },
+        "rowCap": {
+          "name": "rowCap",
+          "description": "Shows only the first `rowCap` flat rows (rounded down) until the Show all button is pressed.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "showAllLabel": {
+          "name": "showAllLabel",
+          "description": "The Show all button's text for `total` rows; defaults to \"Show all 2,571 rows\".",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(total: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(total: number) => string"
+            },
+            "defaultValue": {
+              "summary": "(total: number): string =>\n    `Show all ${GROUPED.format(total)} rows`"
+            }
+          }
+        },
+        "capNote": {
+          "name": "capNote",
+          "description": "A muted note beside the Show all button (\"Showing 200 of 2,571 plants\"); none by default.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(shown: number, total: number) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(shown: number, total: number) => ReactNode"
+            }
+          }
+        },
+        "zeroMuted": {
+          "name": "zeroMuted",
+          "description": "Mutes a numeric cell whose field is `0`; default true.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "components": {
+    "core-meter": {
+      "id": "core-meter",
+      "path": "./src/core/Meter/Meter.stories.tsx",
+      "name": "Meter",
+      "description": "How a whole splits into parts: one flat bar of N segments, each as wide as\nits share of the sum, and a legend of swatch, label, count and share under\nit. The bar is decorative (`aria-hidden`); the legend list carries every\nnumber, and the `figure` takes `label` as its name. A zero segment keeps a\n1px sliver in the bar and its legend item, with no share.\n\n`layout=\"compact\"` is the bar alone, as shares of `total`. All of it is\n`aria-hidden`: the table cell around it prints the count and the share.\nIt renders spans, so it is valid inside a cell's own `span`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Meter",
+        "exportName": "Meter",
+        "filePath": "src/core/Meter/Meter.tsx",
+        "props": {
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"stacked\" | \"compact\"",
+              "value": [
+                {
+                  "value": "\"stacked\""
+                },
+                {
+                  "value": "\"compact\""
+                }
+              ]
+            },
+            "description": "`stacked` (the default) is the named figure: the bar over its legend.",
+            "defaultValue": {
+              "value": "'stacked'"
+            },
+            "parent": {
+              "name": "MeterProperties",
+              "fileName": "src/core/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "segments": {
+            "name": "segments",
+            "required": true,
+            "type": {
+              "name": "readonly MeterSegment[]",
+              "element": {
+                "name": "MeterSegment"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "MeterProperties",
+              "fileName": "src/core/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string | undefined"
+            },
+            "description": "The figure's accessible name (\"Greenhouse stock\"); the legend carries the numbers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MeterProperties",
+              "fileName": "src/core/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "formatValue": {
+            "name": "formatValue",
+            "required": false,
+            "type": {
+              "name": "(value: number) => string"
+            },
+            "description": "Prints a count in the legend, already clamped to 0 like the bar; defaults to `en-US` grouping (\"5,244\").",
+            "defaultValue": {
+              "value": "(value: number): string => GROUPED.format(value)"
+            },
+            "parent": {
+              "name": "MeterProperties",
+              "fileName": "src/core/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Meter/Meter.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The whole the segments are part of; what they leave is drawn as track. Defaults to their sum, as does a non-finite total or one below it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MeterProperties",
+              "fileName": "src/core/Meter/Meter.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Meter/Meter.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "layout": {
+          "name": "layout",
+          "description": "`stacked` (the default) is the named figure: the bar over its legend.",
+          "type": {
+            "required": false,
+            "raw": "\"stacked\" | \"compact\"",
+            "name": "enum",
+            "value": [
+              "stacked",
+              "compact"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"stacked\" | \"compact\""
+            },
+            "defaultValue": {
+              "summary": "'stacked'"
+            }
+          }
+        },
+        "segments": {
+          "name": "segments",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly MeterSegment[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MeterSegment"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly MeterSegment[]"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The figure's accessible name (\"Greenhouse stock\"); the legend carries the numbers.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | undefined"
+            }
+          }
+        },
+        "formatValue": {
+          "name": "formatValue",
+          "description": "Prints a count in the legend, already clamped to 0 like the bar; defaults to `en-US` grouping (\"5,244\").",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => string"
+            },
+            "defaultValue": {
+              "summary": "(value: number): string => GROUPED.format(value)"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "The whole the segments are part of; what they leave is drawn as track. Defaults to their sum, as does a non-finite total or one below it.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

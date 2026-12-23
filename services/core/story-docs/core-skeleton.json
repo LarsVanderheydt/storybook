@@ -1,0 +1,166 @@
+{
+  "components": {
+    "core-skeleton": {
+      "id": "core-skeleton",
+      "name": "Skeleton",
+      "path": "./src/core/Skeleton/Skeleton.stories.tsx",
+      "import": "import { Card, ModeSplit, Skeleton } from '@lsvt/ui';",
+      "stories": {
+        "core-skeleton--default": {
+          "id": "core-skeleton--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Skeleton />;",
+          "template": [
+            "const Default = () => <Skeleton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-skeleton--labelled": {
+          "id": "core-skeleton--labelled",
+          "name": "Labelled",
+          "snippet": "const Labelled = () => <Skeleton label=\"Loading deliveries\" />;",
+          "template": [
+            "const Labelled = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading deliveries\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-skeleton--text": {
+          "id": "core-skeleton--text",
+          "name": "Text",
+          "snippet": "const Text = () => (\n  <Skeleton variant=\"text\" lines={3} label=\"Loading plant care\" />\n);",
+          "template": [
+            "const Text = () => (\n  <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"text\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "lines",
+              "text": " lines={3}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading plant care\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "lines",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "core-skeleton--one-line": {
+          "id": "core-skeleton--one-line",
+          "name": "One Line",
+          "snippet": "const OneLine = () => <Skeleton variant=\"text\" lines={1} />;",
+          "template": [
+            "const OneLine = () => <Skeleton",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"text\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "lines",
+              "text": " lines={1}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "lines"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-skeleton--long-text": {
+          "id": "core-skeleton--long-text",
+          "name": "Long Text",
+          "snippet": "const LongText = (properties) => (\n    <div style={NARROW}>\n        <Skeleton {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongText = (properties) => (\n    <div style={NARROW}>\n        <Skeleton {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-skeleton--siblings": {
+          "id": "core-skeleton--siblings",
+          "name": "Siblings",
+          "snippet": "const Siblings = () => (\n    <div style={{ display: 'grid', gap: 8 }}>\n        <Skeleton height=\"3rem\" label=\"Loading more customers\" />\n        <Skeleton height=\"3rem\" />\n        <Skeleton height=\"3rem\" />\n    </div>\n);",
+          "template": [
+            "const Siblings = () => (\n    <div style={{ display: 'grid', gap: 8 }}>\n        <Skeleton height=\"3rem\" label=\"Loading more customers\" />\n        <Skeleton height=\"3rem\" />\n        <Skeleton height=\"3rem\" />\n    </div>\n);"
+          ]
+        },
+        "core-skeleton--all-parts": {
+          "id": "core-skeleton--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <div style={{ display: 'grid', gap: 12, maxWidth: 480 }}>\n        <Skeleton height=\"3rem\" label=\"Loading deliveries\" />\n        <Skeleton variant=\"text\" lines={3} />\n    </div>\n);",
+          "template": [
+            "const AllParts = () => (\n    <div style={{ display: 'grid', gap: 12, maxWidth: 480 }}>\n        <Skeleton height=\"3rem\" label=\"Loading deliveries\" />\n        <Skeleton variant=\"text\" lines={3} />\n    </div>\n);"
+          ]
+        },
+        "core-skeleton--both-modes": {
+          "id": "core-skeleton--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;"
+          ]
+        },
+        "core-skeleton--in-context": {
+          "id": "core-skeleton--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <Card\n            title=\"Deliveries\"\n            question=\"Which vans reach the greenhouse this week?\"\n        >\n            <Skeleton height=\"6rem\" label=\"Loading deliveries\" />\n        </Card>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <Card\n            title=\"Deliveries\"\n            question=\"Which vans reach the greenhouse this week?\"\n        >\n            <Skeleton height=\"6rem\" label=\"Loading deliveries\" />\n        </Card>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

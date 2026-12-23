@@ -1,0 +1,159 @@
+{
+  "components": {
+    "core-chip": {
+      "id": "core-chip",
+      "path": "./src/core/Chip/Chip.stories.tsx",
+      "name": "Chip",
+      "description": "A pill for a tag, a kind or an applied filter. Passing `onRemove` adds a\nreal button named \"Remove \" plus the label; without it the chip is display-only\ntext with no focus stop.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Chip",
+        "exportName": "Chip",
+        "filePath": "src/core/Chip/Chip.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The chip's text, also its hover title and the remove button's name (\"Remove \" plus the label).",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipProperties",
+              "fileName": "src/core/Chip/Chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Chip/Chip.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"ok\" | \"warn\" | \"bad\" | \"info\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"bad\""
+                },
+                {
+                  "value": "\"info\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'neutral'"
+            },
+            "parent": {
+              "name": "ChipProperties",
+              "fileName": "src/core/Chip/Chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Chip/Chip.tsx"
+              }
+            ]
+          },
+          "onRemove": {
+            "name": "onRemove",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Adds a remove button; the caller drops the chip and moves focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipProperties",
+              "fileName": "src/core/Chip/Chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Chip/Chip.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "HTMLAttributes",
+              "AriaAttributes"
+            ],
+            "count": 276
+          }
+        ]
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The chip's text, also its hover title and the remove button's name (\"Remove \" plus the label).",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"ok\" | \"warn\" | \"bad\" | \"info\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "ok",
+              "warn",
+              "bad",
+              "info"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"ok\" | \"warn\" | \"bad\" | \"info\""
+            },
+            "defaultValue": {
+              "summary": "'neutral'"
+            }
+          }
+        },
+        "onRemove": {
+          "name": "onRemove",
+          "description": "Adds a remove button; the caller drops the chip and moves focus.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

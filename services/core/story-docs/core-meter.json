@@ -1,0 +1,127 @@
+{
+  "components": {
+    "core-meter": {
+      "id": "core-meter",
+      "name": "Meter",
+      "path": "./src/core/Meter/Meter.stories.tsx",
+      "import": "import { Meter, ModeSplit, Table } from '@lsvt/ui';",
+      "stories": {
+        "core-meter--default": {
+          "id": "core-meter--default",
+          "name": "Default",
+          "snippet": "const Default = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const Default = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-meter--zero-segment": {
+          "id": "core-meter--zero-segment",
+          "name": "Zero Segment",
+          "snippet": "const ZeroSegment = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const ZeroSegment = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-meter--all-zero": {
+          "id": "core-meter--all-zero",
+          "name": "All Zero",
+          "snippet": "const AllZero = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const AllZero = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-meter--bad-values": {
+          "id": "core-meter--bad-values",
+          "name": "Bad Values",
+          "snippet": "const BadValues = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const BadValues = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-meter--many-segments": {
+          "id": "core-meter--many-segments",
+          "name": "Many Segments",
+          "snippet": "const ManySegments = (properties) => (\n    <div style={NARROW}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const ManySegments = (properties) => (\n    <div style={NARROW}>\n        <Meter {...properties} />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `manyParts` could not be resolved statically."
+        },
+        "core-meter--halves-and-tinies": {
+          "id": "core-meter--halves-and-tinies",
+          "name": "Halves And Tinies",
+          "snippet": "const HalvesAndTinies = (properties) => (\n    <div style={NARROW}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const HalvesAndTinies = (properties) => (\n    <div style={NARROW}>\n        <Meter {...properties} />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `manyParts` could not be resolved statically."
+        },
+        "core-meter--custom-format": {
+          "id": "core-meter--custom-format",
+          "name": "Custom Format",
+          "snippet": "const CustomFormat = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const CustomFormat = (properties) => (\n    <div style={WIDE}>\n        <Meter {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-meter--long-content": {
+          "id": "core-meter--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Meter {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Meter {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-meter--compact": {
+          "id": "core-meter--compact",
+          "name": "Compact",
+          "snippet": "const Compact = () => <div style={WIDE}>{plantsTable}</div>;",
+          "template": [
+            "const Compact = () => <div style={WIDE}>{plantsTable}</div>;"
+          ]
+        },
+        "core-meter--compact-fractions": {
+          "id": "core-meter--compact-fractions",
+          "name": "Compact Fractions",
+          "snippet": "const CompactFractions = () => (\n    <div style={WIDE}>\n        <Meter\n            layout=\"compact\"\n            segments={[{ label: 'Unsold', value: 0.1 }]}\n            total={0.4}\n        />{' '}\n        <Meter\n            layout=\"compact\"\n            segments={[{ label: 'Unsold', value: 0.25 }]}\n        />{' '}\n        <Meter\n            layout=\"compact\"\n            segments={[\n                { label: 'Unsold', value: 0.7 },\n                { label: 'Held', value: 0.1 },\n            ]}\n            total={0.8}\n        />\n    </div>\n);",
+          "template": [
+            "const CompactFractions = () => (\n    <div style={WIDE}>\n        <Meter\n            layout=\"compact\"\n            segments={[{ label: 'Unsold', value: 0.1 }]}\n            total={0.4}\n        />{' '}\n        <Meter\n            layout=\"compact\"\n            segments={[{ label: 'Unsold', value: 0.25 }]}\n        />{' '}\n        <Meter\n            layout=\"compact\"\n            segments={[\n                { label: 'Unsold', value: 0.7 },\n                { label: 'Held', value: 0.1 },\n            ]}\n            total={0.8}\n        />\n    </div>\n);"
+          ]
+        },
+        "core-meter--all-parts": {
+          "id": "core-meter--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <div style={WIDE}>\n        <Meter\n            label=\"Tones\"\n            segments={[\n                { label: 'One', value: 40 },\n                { label: 'Two', value: 0 },\n                { label: 'Three', value: 20 },\n                { label: 'Four', value: 15 },\n                { label: 'Five', value: 15 },\n                { label: 'Six', value: 10 },\n            ]}\n        />\n        <Meter\n            layout=\"compact\"\n            segments={[{ label: 'One', value: 40 }]}\n            total={100}\n        />\n    </div>\n);",
+          "template": [
+            "const AllParts = () => (\n    <div style={WIDE}>\n        <Meter\n            label=\"Tones\"\n            segments={[\n                { label: 'One', value: 40 },\n                { label: 'Two', value: 0 },\n                { label: 'Three', value: 20 },\n                { label: 'Four', value: 15 },\n                { label: 'Five', value: 15 },\n                { label: 'Six', value: 10 },\n            ]}\n        />\n        <Meter\n            layout=\"compact\"\n            segments={[{ label: 'One', value: 40 }]}\n            total={100}\n        />\n    </div>\n);"
+          ]
+        },
+        "core-meter--both-modes": {
+          "id": "core-meter--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;"
+          ]
+        },
+        "core-meter--compact-both-modes": {
+          "id": "core-meter--compact-both-modes",
+          "name": "Compact Both Modes",
+          "snippet": "const CompactBothModes = () => <ModeSplit>{plantsTable}</ModeSplit>;",
+          "template": [
+            "const CompactBothModes = () => <ModeSplit>{plantsTable}</ModeSplit>;"
+          ]
+        },
+        "core-meter--in-context": {
+          "id": "core-meter--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <section aria-label=\"Places\" style={PANELS}>\n            <Meter label=\"Greenhouse stock\" segments={STOCK} />\n            <Meter\n                label=\"Market stock\"\n                segments={[\n                    { label: 'Sold', value: 11342 },\n                    { label: 'Lost', value: 0 },\n                    { label: 'Held', value: 118 },\n                    { label: 'Unsold', value: 2571 },\n                ]}\n            />\n        </section>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <section aria-label=\"Places\" style={PANELS}>\n            <Meter label=\"Greenhouse stock\" segments={STOCK} />\n            <Meter\n                label=\"Market stock\"\n                segments={[\n                    { label: 'Sold', value: 11342 },\n                    { label: 'Lost', value: 0 },\n                    { label: 'Held', value: 118 },\n                    { label: 'Unsold', value: 2571 },\n                ]}\n            />\n        </section>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

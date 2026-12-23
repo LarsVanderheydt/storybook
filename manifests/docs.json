@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "docs": {
+    "overview--docs": {
+      "id": "overview--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview--docs.json#/components/overview--docs/docs/overview--docs"
+      },
+      "title": "Overview"
+    },
+    "docs-mcp-server--docs": {
+      "id": "docs-mcp-server--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/docs-mcp-server--docs.json#/components/docs-mcp-server--docs/docs/docs-mcp-server--docs"
+      },
+      "title": "Docs MCP server",
+      "summary": "# Docs MCP server `@lsvt/ui` ships an MCP server with its own docs. A coding agent asks it..."
+    },
+    "testing--docs": {
+      "id": "testing--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/testing--docs.json#/components/testing--docs/docs/testing--docs"
+      },
+      "title": "Testing",
+      "summary": "# Testing harnesses `@lsvt/ui/testing` holds one harness per component: a plain function t..."
+    }
+  }
+}

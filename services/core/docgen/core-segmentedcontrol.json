@@ -1,0 +1,189 @@
+{
+  "components": {
+    "core-segmentedcontrol": {
+      "id": "core-segmentedcontrol",
+      "path": "./src/core/SegmentedControl/SegmentedControl.stories.tsx",
+      "name": "SegmentedControl",
+      "description": "A single choice from a few options, drawn as a row of buttons inside one\nneutral edge: the WAI-ARIA radio group pattern, hand-built. The root is a\n`radiogroup` named by `label`; each option a `button role=\"radio\"`. Only\nthe checked option is a Tab stop (the first enabled one when none is\nchecked); the arrow keys move focus and check, wrapping, Home and End go to\nthe ends, and Space checks; in a right-to-left context Left and Right swap.\nIt filters one view; it is not Tabs (no panels). In development it warns\nonce when two options share a value.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SegmentedControl",
+        "exportName": "SegmentedControl",
+        "filePath": "src/core/SegmentedControl/SegmentedControl.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The radiogroup's accessible name (\"Show plants\"); not shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProperties",
+              "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "readonly SegmentedOption[]",
+              "element": {
+                "name": "SegmentedOption"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProperties",
+              "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The checked option's value when controlled. Controlled or not is decided\non the first render (`value !== undefined`) and kept: a later\n`value={undefined}` does not hand over to `defaultValue`. To clear, pass\na value no option has, such as `''`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProperties",
+              "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The first checked value when uncontrolled; leave out to check none.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProperties",
+              "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called with the newly checked value; not called when the checked option is chosen again.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SegmentedControlProperties",
+              "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/SegmentedControl/SegmentedControl.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The radiogroup's accessible name (\"Show plants\"); not shown.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly SegmentedOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SegmentedOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly SegmentedOption[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The checked option's value when controlled. Controlled or not is decided\non the first render (`value !== undefined`) and kept: a later\n`value={undefined}` does not hand over to `defaultValue`. To clear, pass\na value no option has, such as `''`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The first checked value when uncontrolled; leave out to check none.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "Called with the newly checked value; not called when the checked option is chosen again.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

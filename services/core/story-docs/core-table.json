@@ -1,0 +1,69 @@
+{
+  "components": {
+    "core-table": {
+      "id": "core-table",
+      "name": "PlantTable",
+      "path": "./src/core/Table/Table.stories.tsx",
+      "import": "import { ModeSplit, Table } from '@lsvt/ui';\nimport { PLANT_COLUMNS, PLANT_GROUPS } from './tableStoryData';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-table--default": {
+          "id": "core-table--default",
+          "name": "Default",
+          "snippet": "const Default = (properties) => (\n    <div style={WIDE}>\n        <PlantTable {...properties} />\n    </div>\n);",
+          "template": [
+            "const Default = (properties) => (\n    <div style={WIDE}>\n        <PlantTable {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-table--row-groups": {
+          "id": "core-table--row-groups",
+          "name": "Row Groups",
+          "snippet": "const RowGroups = () => (\n    <div style={WIDE}>\n        <Table\n            label=\"Table of the places\"\n            columns={[\n                { key: 'name', header: 'Plant' },\n                { key: 'grown', header: 'Grown', numeric: true },\n                { key: 'unsold', header: 'Unsold', numeric: true },\n            ]}\n            groups={[\n                {\n                    label: 'Greenhouse',\n                    meta: '· 2 plants',\n                    rows: [\n                        {\n                            name: 'Boston fern',\n                            grown: 642,\n                            unsold: 124,\n                        },\n                        { name: 'Aloe', grown: 86, unsold: 0 },\n                    ],\n                },\n                {\n                    label: 'Outdoors',\n                    meta: '· 1 plant',\n                    rows: [\n                        { name: 'Lavender', grown: 14031, unsold: 2571 },\n                    ],\n                },\n            ]}\n            rowKey={(row) => row.name}\n            rowHeader=\"name\"\n        />\n    </div>\n);",
+          "template": [
+            "const RowGroups = () => (\n    <div style={WIDE}>\n        <Table\n            label=\"Table of the places\"\n            columns={[\n                { key: 'name', header: 'Plant' },\n                { key: 'grown', header: 'Grown', numeric: true },\n                { key: 'unsold', header: 'Unsold', numeric: true },\n            ]}\n            groups={[\n                {\n                    label: 'Greenhouse',\n                    meta: '· 2 plants',\n                    rows: [\n                        {\n                            name: 'Boston fern',\n                            grown: 642,\n                            unsold: 124,\n                        },\n                        { name: 'Aloe', grown: 86, unsold: 0 },\n                    ],\n                },\n                {\n                    label: 'Outdoors',\n                    meta: '· 1 plant',\n                    rows: [\n                        { name: 'Lavender', grown: 14031, unsold: 2571 },\n                    ],\n                },\n            ]}\n            rowKey={(row) => row.name}\n            rowHeader=\"name\"\n        />\n    </div>\n);"
+          ]
+        },
+        "core-table--capped": {
+          "id": "core-table--capped",
+          "name": "Capped",
+          "snippet": "const Capped = () => (\n    <div style={CAPPED}>\n        <Table\n            label=\"Plants left on the shelf\"\n            columns={[\n                { key: 'label', header: 'Label' },\n                { key: 'checked', header: 'Checked' },\n            ]}\n            rows={Array.from({ length: 250 }, (_, index) => ({\n                label: `plant_label_${index}`,\n                checked: index % 3 === 0 ? 'Yes' : 'No',\n            }))}\n            rowKey={(row) => row.label}\n            rowHeader=\"label\"\n            rowCap={200}\n            showAllLabel={(total) => `Show all ${total} plants`}\n            capNote={(shown, total) =>\n                `Showing ${shown} of ${total} plants`\n            }\n        />\n    </div>\n);",
+          "template": [
+            "const Capped = () => (\n    <div style={CAPPED}>\n        <Table\n            label=\"Plants left on the shelf\"\n            columns={[\n                { key: 'label', header: 'Label' },\n                { key: 'checked', header: 'Checked' },\n            ]}\n            rows={Array.from({ length: 250 }, (_, index) => ({\n                label: `plant_label_${index}`,\n                checked: index % 3 === 0 ? 'Yes' : 'No',\n            }))}\n            rowKey={(row) => row.label}\n            rowHeader=\"label\"\n            rowCap={200}\n            showAllLabel={(total) => `Show all ${total} plants`}\n            capNote={(shown, total) =>\n                `Showing ${shown} of ${total} plants`\n            }\n        />\n    </div>\n);"
+          ]
+        },
+        "core-table--narrow": {
+          "id": "core-table--narrow",
+          "name": "Narrow",
+          "snippet": "const Narrow = (properties) => (\n    <div style={NARROW}>\n        <PlantTable {...properties} />\n    </div>\n);",
+          "template": [
+            "const Narrow = (properties) => (\n    <div style={NARROW}>\n        <PlantTable {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-table--all-parts": {
+          "id": "core-table--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <div style={{ ...WIDE, display: 'grid', gap: 24 }}>\n        <Table\n            label=\"Table of the plants\"\n            columns={[\n                { key: 'name', header: 'Plant' },\n                {\n                    key: 'unsold',\n                    header: 'Unsold',\n                    numeric: true,\n                    group: 'Season',\n                    sortable: true,\n                },\n                {\n                    key: 'sold',\n                    header: 'Sold',\n                    numeric: true,\n                    group: 'Season',\n                },\n            ]}\n            groups={[\n                {\n                    label: 'Greenhouse',\n                    meta: '· 1 plant',\n                    rows: [{ name: 'Aloe', unsold: 0, sold: 86 }],\n                },\n            ]}\n            rowKey={(row) => row.name}\n            rowHeader=\"name\"\n            sort={{ key: 'unsold', direction: 'descending' }}\n        />\n        <Table\n            label=\"Plants left on the shelf\"\n            columns={[{ key: 'label', header: 'Label' }]}\n            rows={['label_a', 'label_b', 'label_c'].map((label) => ({\n                label,\n            }))}\n            rowKey={(row) => row.label}\n            rowHeader=\"label\"\n            rowCap={2}\n            capNote={(shown, total) =>\n                `Showing ${shown} of ${total} plants`\n            }\n        />\n    </div>\n);",
+          "template": [
+            "const AllParts = () => (\n    <div style={{ ...WIDE, display: 'grid', gap: 24 }}>\n        <Table\n            label=\"Table of the plants\"\n            columns={[\n                { key: 'name', header: 'Plant' },\n                {\n                    key: 'unsold',\n                    header: 'Unsold',\n                    numeric: true,\n                    group: 'Season',\n                    sortable: true,\n                },\n                {\n                    key: 'sold',\n                    header: 'Sold',\n                    numeric: true,\n                    group: 'Season',\n                },\n            ]}\n            groups={[\n                {\n                    label: 'Greenhouse',\n                    meta: '· 1 plant',\n                    rows: [{ name: 'Aloe', unsold: 0, sold: 86 }],\n                },\n            ]}\n            rowKey={(row) => row.name}\n            rowHeader=\"name\"\n            sort={{ key: 'unsold', direction: 'descending' }}\n        />\n        <Table\n            label=\"Plants left on the shelf\"\n            columns={[{ key: 'label', header: 'Label' }]}\n            rows={['label_a', 'label_b', 'label_c'].map((label) => ({\n                label,\n            }))}\n            rowKey={(row) => row.label}\n            rowHeader=\"label\"\n            rowCap={2}\n            capNote={(shown, total) =>\n                `Showing ${shown} of ${total} plants`\n            }\n        />\n    </div>\n);"
+          ]
+        },
+        "core-table--both-modes": {
+          "id": "core-table--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;"
+          ]
+        },
+        "core-table--in-context": {
+          "id": "core-table--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <section aria-labelledby=\"plants-heading\">\n            <h2 id=\"plants-heading\" style={{ margin: '0 0 12px' }}>\n                Plants\n            </h2>\n            <Table\n                label=\"Table of the plants\"\n                columns={PLANT_COLUMNS}\n                groups={PLANT_GROUPS}\n                rowKey={(row) => row.name}\n                rowHeader=\"name\"\n                sort={{ key: 'unsold', direction: 'descending' }}\n            />\n        </section>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <section aria-labelledby=\"plants-heading\">\n            <h2 id=\"plants-heading\" style={{ margin: '0 0 12px' }}>\n                Plants\n            </h2>\n            <Table\n                label=\"Table of the plants\"\n                columns={PLANT_COLUMNS}\n                groups={PLANT_GROUPS}\n                rowKey={(row) => row.name}\n                rowHeader=\"name\"\n                sort={{ key: 'unsold', direction: 'descending' }}\n            />\n        </section>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+@layer reset;@layer ui{.ui-provider{background:var(--ui-bg);color:var(--ui-text);font-family:var(--ui-font-ui);font-size:var(--ui-fs);line-height:var(--ui-line-height)}.ui-provider__portal{display:contents}}

@@ -1,0 +1,102 @@
+{
+  "components": {
+    "core-chip": {
+      "id": "core-chip",
+      "name": "Chip",
+      "path": "./src/core/Chip/Chip.stories.tsx",
+      "import": "import { Badge, Chip, ModeSplit } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-chip--default": {
+          "id": "core-chip--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Chip label=\"Fern\" />;",
+          "template": [
+            "const Default = () => <Chip",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Fern\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-chip--removable": {
+          "id": "core-chip--removable",
+          "name": "Removable",
+          "snippet": "const Removable = () => <Chip label=\"Place: Greenhouse\" onRemove={fn()} />;",
+          "template": [
+            "const Removable = () => <Chip",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Place: Greenhouse\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onRemove",
+              "text": " onRemove={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onRemove"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-chip--variants": {
+          "id": "core-chip--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => (\n    <div style={ROW}>\n        {KINDS.map(([variant, label]) => (\n            <Chip key={variant} label={label} variant={variant} />\n        ))}\n    </div>\n);",
+          "template": [
+            "const Variants = () => (\n    <div style={ROW}>\n        {KINDS.map(([variant, label]) => (\n            <Chip key={variant} label={label} variant={variant} />\n        ))}\n    </div>\n);"
+          ]
+        },
+        "core-chip--long-label": {
+          "id": "core-chip--long-label",
+          "name": "Long Label",
+          "snippet": "const LongLabel = (properties) => (\n    <div style={{ width: 220 }}>\n        <Chip {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongLabel = (properties) => (\n    <div style={{ width: 220 }}>\n        <Chip {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-chip--both-modes": {
+          "id": "core-chip--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{variantStack}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{variantStack}</ModeSplit>;"
+          ]
+        },
+        "core-chip--in-context": {
+          "id": "core-chip--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <h4 style={{ margin: 0, fontSize: 16 }}>Plants</h4>\n        <div style={ROW}>\n            {FILTERS.map((label) => (\n                <Chip key={label} label={label} onRemove={fn()} />\n            ))}\n        </div>\n        <table style={TABLE}>\n            <thead>\n                <tr>\n                    <th style={CELL}>Plant</th>\n                    <th style={CELL}>Kind</th>\n                    <th style={CELL}>Last order</th>\n                </tr>\n            </thead>\n            <tbody>\n                {PLANTS.map(([plant, variant, kind, tone, status]) => (\n                    <tr key={plant}>\n                        <td style={CELL}>{plant}</td>\n                        <td style={CELL}>\n                            <Chip label={kind} variant={variant} />\n                        </td>\n                        <td style={CELL}>\n                            <Badge variant={tone}>{status}</Badge>\n                        </td>\n                    </tr>\n                ))}\n            </tbody>\n        </table>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <h4 style={{ margin: 0, fontSize: 16 }}>Plants</h4>\n        <div style={ROW}>\n            {FILTERS.map((label) => (\n                <Chip key={label} label={label} onRemove={fn()} />\n            ))}\n        </div>\n        <table style={TABLE}>\n            <thead>\n                <tr>\n                    <th style={CELL}>Plant</th>\n                    <th style={CELL}>Kind</th>\n                    <th style={CELL}>Last order</th>\n                </tr>\n            </thead>\n            <tbody>\n                {PLANTS.map(([plant, variant, kind, tone, status]) => (\n                    <tr key={plant}>\n                        <td style={CELL}>{plant}</td>\n                        <td style={CELL}>\n                            <Chip label={kind} variant={variant} />\n                        </td>\n                        <td style={CELL}>\n                            <Badge variant={tone}>{status}</Badge>\n                        </td>\n                    </tr>\n                ))}\n            </tbody>\n        </table>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

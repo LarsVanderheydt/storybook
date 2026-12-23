@@ -1,0 +1,152 @@
+{
+  "components": {
+    "core-link": {
+      "id": "core-link",
+      "path": "./src/core/Link/Link.stories.tsx",
+      "name": "Link",
+      "description": "A native anchor in the theme's accent ink. Font, size and weight come from\nthe text around it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "Link",
+        "filePath": "src/core/Link/Link.tsx",
+        "props": {
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/core/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Link/Link.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"inline\" | \"standalone\"",
+              "value": [
+                {
+                  "value": "\"inline\""
+                },
+                {
+                  "value": "\"standalone\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'inline'"
+            },
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/core/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Link/Link.tsx"
+              }
+            ]
+          },
+          "external": {
+            "name": "external",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Opens in a new tab, marked by an arrow and by hidden text in the accessible name.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProperties",
+              "fileName": "src/core/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Link/Link.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "AnchorHTMLAttributes"
+            ],
+            "count": 282
+          }
+        ]
+      },
+      "argTypes": {
+        "href": {
+          "name": "href",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"inline\" | \"standalone\"",
+            "name": "enum",
+            "value": [
+              "inline",
+              "standalone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"inline\" | \"standalone\""
+            },
+            "defaultValue": {
+              "summary": "'inline'"
+            }
+          }
+        },
+        "external": {
+          "name": "external",
+          "description": "Opens in a new tab, marked by an arrow and by hidden text in the accessible name.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

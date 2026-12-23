@@ -1,0 +1,317 @@
+{
+  "components": {
+    "core-stat": {
+      "id": "core-stat",
+      "name": "Stat",
+      "path": "./src/core/Stat/Stat.stories.tsx",
+      "import": "import { ModeSplit, Stat } from '@lsvt/ui';",
+      "stories": {
+        "core-stat--default": {
+          "id": "core-stat--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Stat\n    label=\"Rain water used\"\n    value=\"62.5\"\n    unit=\"%\"\n    delta={{ direction: 'up', text: '+2.4 pts on last week' }}\n    tone=\"good\"\n    hint=\"750 of 1,200 litres\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Stat",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Rain water used\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"62.5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "unit",
+              "text": "\n    unit=\"%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delta",
+              "text": "\n    delta={{ direction: 'up', text: '+2.4 pts on last week' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"good\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"750 of 1,200 litres\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "unit",
+                "delta",
+                "tone",
+                "hint"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-stat--hero": {
+          "id": "core-stat--hero",
+          "name": "Hero",
+          "snippet": "const Hero = () => (\n  <Stat\n    label=\"Rain water used\"\n    value=\"62.5\"\n    unit=\"%\"\n    delta={{ direction: 'up', text: '+2.4 pts on last week' }}\n    tone=\"good\"\n    hint=\"750 of 1,200 litres\"\n    hero\n  />\n);",
+          "template": [
+            "const Hero = () => (\n  <Stat",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Rain water used\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"62.5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "unit",
+              "text": "\n    unit=\"%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delta",
+              "text": "\n    delta={{ direction: 'up', text: '+2.4 pts on last week' }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"good\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"750 of 1,200 litres\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hero",
+              "text": "\n    hero",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "unit",
+                "delta",
+                "tone",
+                "hint",
+                "hero"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-stat--delta-tones": {
+          "id": "core-stat--delta-tones",
+          "name": "Delta Tones",
+          "snippet": "const DeltaTones = () => tones;",
+          "template": [
+            "const DeltaTones = () => tones;"
+          ]
+        },
+        "core-stat--with-badge": {
+          "id": "core-stat--with-badge",
+          "name": "With Badge",
+          "snippet": "const WithBadge = () => (\n    <div style={ROW}>\n        <Stat\n            label=\"Frost-free nights\"\n            value=\"23\"\n            badge={{ variant: 'ok', text: 'Safe to plant out' }}\n        />\n        <Stat\n            label=\"Water tank\"\n            badge={{ variant: 'warn', text: 'Refill in 2 days' }}\n        />\n    </div>\n);",
+          "template": [
+            "const WithBadge = () => (\n    <div style={ROW}>\n        <Stat\n            label=\"Frost-free nights\"\n            value=\"23\"\n            badge={{ variant: 'ok', text: 'Safe to plant out' }}\n        />\n        <Stat\n            label=\"Water tank\"\n            badge={{ variant: 'warn', text: 'Refill in 2 days' }}\n        />\n    </div>\n);"
+          ]
+        },
+        "core-stat--no-data": {
+          "id": "core-stat--no-data",
+          "name": "No Data",
+          "snippet": "const NoData = () => (\n  <Stat\n    label=\"Oldest open order\"\n    value={undefined}\n    unit={undefined}\n    delta={undefined}\n    tone={undefined}\n    hint=\"No orders open today\"\n  />\n);",
+          "template": [
+            "const NoData = () => (\n  <Stat",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Oldest open order\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "unit",
+              "text": "\n    unit={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delta",
+              "text": "\n    delta={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"No orders open today\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "unit",
+                "delta",
+                "tone",
+                "hint"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-stat--with-chart": {
+          "id": "core-stat--with-chart",
+          "name": "With Chart",
+          "snippet": "const WithChart = () => (\n  <Stat\n    label=\"Water left\"\n    value={<span style={{ color: 'var(--ui-warn-ink)' }}>66</span>}\n    unit=\"%\"\n    delta={undefined}\n    tone={undefined}\n    hint=\"32 of 48 litres\"\n  >\n    <div\n        role=\"img\"\n        aria-label=\"Water used: 34%\"\n        style={{ height: 6, background: 'var(--ui-surface-2)' }}\n    >\n        <div\n            style={{\n                width: '34%',\n                height: '100%',\n                background: 'var(--ui-text-3)',\n            }}\n        />\n    </div>\n  </Stat>\n);",
+          "template": [
+            "const WithChart = () => (\n  <Stat",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Water left\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={<span style={{ color: 'var(--ui-warn-ink)' }}>66</span>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "unit",
+              "text": "\n    unit=\"%\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "delta",
+              "text": "\n    delta={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"32 of 48 litres\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "unit",
+                "delta",
+                "tone",
+                "hint",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div\n        role=\"img\"\n        aria-label=\"Water used: 34%\"\n        style={{ height: 6, background: 'var(--ui-surface-2)' }}\n    >\n        <div\n            style={{\n                width: '34%',\n                height: '100%',\n                background: 'var(--ui-text-3)',\n            }}\n        />\n    </div>",
+              "space": "\n    "
+            },
+            "\n  </Stat>\n);"
+          ],
+          "description": "A node draws the figure and a small chart sits under the hint."
+        },
+        "core-stat--long-content": {
+          "id": "core-stat--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Stat {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Stat {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-stat--all-parts": {
+          "id": "core-stat--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <div style={ROW}>\n        <Stat\n            label=\"Rain water used\"\n            value=\"62.5\"\n            unit=\"%\"\n            delta={{ direction: 'down', text: '−0.3 pts on last week' }}\n            hint=\"750 of 1,200 litres\"\n        />\n        <Stat\n            label=\"Warm greenhouses\"\n            value=\"16\"\n            delta={{ direction: 'up', text: '+1 on last week' }}\n            hint=\"3 heated since Monday\"\n            hero\n        />\n        <Stat\n            label=\"Frozen pots per shelf\"\n            value=\"5.0\"\n            delta={{ direction: 'down', text: '−0.6 on last week' }}\n            tone=\"good\"\n        />\n    </div>\n);",
+          "template": [
+            "const AllParts = () => (\n    <div style={ROW}>\n        <Stat\n            label=\"Rain water used\"\n            value=\"62.5\"\n            unit=\"%\"\n            delta={{ direction: 'down', text: '−0.3 pts on last week' }}\n            hint=\"750 of 1,200 litres\"\n        />\n        <Stat\n            label=\"Warm greenhouses\"\n            value=\"16\"\n            delta={{ direction: 'up', text: '+1 on last week' }}\n            hint=\"3 heated since Monday\"\n            hero\n        />\n        <Stat\n            label=\"Frozen pots per shelf\"\n            value=\"5.0\"\n            delta={{ direction: 'down', text: '−0.6 on last week' }}\n            tone=\"good\"\n        />\n    </div>\n);"
+          ]
+        },
+        "core-stat--both-modes": {
+          "id": "core-stat--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;"
+          ]
+        },
+        "core-stat--in-context": {
+          "id": "core-stat--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <section aria-label=\"This week\" style={ROW}>\n            <Stat\n                label=\"Rain water used\"\n                value=\"62.5\"\n                unit=\"%\"\n                delta={{ direction: 'up', text: '+2.4 pts on last week' }}\n                tone=\"good\"\n                hint=\"750 of 1,200 litres\"\n                hero\n            />\n            <Stat\n                label=\"Frozen pots per shelf\"\n                value=\"5.0\"\n                delta={{ direction: 'down', text: '−0.6 on last week' }}\n                tone=\"good\"\n                hint=\"45 pots on 9 shelves\"\n            />\n            <Stat\n                label=\"Oldest open order\"\n                value=\"12\"\n                unit=\"days\"\n                delta={{ direction: 'up', text: '+4 days' }}\n                tone=\"bad\"\n                hint=\"3 of 4 orders packed\"\n            />\n            <Stat\n                label=\"Frost-free nights\"\n                value=\"23\"\n                badge={{ variant: 'ok', text: 'Safe to plant out' }}\n                hint=\"Measured at 9 of 12 shops\"\n            />\n        </section>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <section aria-label=\"This week\" style={ROW}>\n            <Stat\n                label=\"Rain water used\"\n                value=\"62.5\"\n                unit=\"%\"\n                delta={{ direction: 'up', text: '+2.4 pts on last week' }}\n                tone=\"good\"\n                hint=\"750 of 1,200 litres\"\n                hero\n            />\n            <Stat\n                label=\"Frozen pots per shelf\"\n                value=\"5.0\"\n                delta={{ direction: 'down', text: '−0.6 on last week' }}\n                tone=\"good\"\n                hint=\"45 pots on 9 shelves\"\n            />\n            <Stat\n                label=\"Oldest open order\"\n                value=\"12\"\n                unit=\"days\"\n                delta={{ direction: 'up', text: '+4 days' }}\n                tone=\"bad\"\n                hint=\"3 of 4 orders packed\"\n            />\n            <Stat\n                label=\"Frost-free nights\"\n                value=\"23\"\n                badge={{ variant: 'ok', text: 'Safe to plant out' }}\n                hint=\"Measured at 9 of 12 shops\"\n            />\n        </section>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

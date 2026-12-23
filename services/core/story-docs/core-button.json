@@ -1,0 +1,332 @@
+{
+  "components": {
+    "core-button": {
+      "id": "core-button",
+      "name": "Button",
+      "path": "./src/core/Button/Button.stories.tsx",
+      "import": "import { Button, Input, ModeSplit } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-button--default": {
+          "id": "core-button--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Button onClick={fn()} variant=\"primary\">\n    Build now\n  </Button>\n);",
+          "template": [
+            "const Default = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Build now",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "core-button--secondary": {
+          "id": "core-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button onClick={fn()}>Build now</Button>;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Build now"
+            },
+            "</Button>;"
+          ]
+        },
+        "core-button--ghost": {
+          "id": "core-button--ghost",
+          "name": "Ghost",
+          "snippet": "const Ghost = () => (\n  <Button onClick={fn()} variant=\"ghost\">\n    Show all 36 plants\n  </Button>\n);",
+          "template": [
+            "const Ghost = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ghost\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Show all 36 plants",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "core-button--danger": {
+          "id": "core-button--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => (\n  <Button onClick={fn()} variant=\"danger\">\n    Delete plant list\n  </Button>\n);",
+          "template": [
+            "const Danger = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Delete plant list",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "core-button--disabled": {
+          "id": "core-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Button onClick={fn()} disabled>Build now</Button>;",
+          "template": [
+            "const Disabled = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Build now"
+            },
+            "</Button>;"
+          ]
+        },
+        "core-button--focusable-when-disabled": {
+          "id": "core-button--focusable-when-disabled",
+          "name": "Focusable When Disabled",
+          "snippet": "const FocusableWhenDisabled = () => (\n  <Button onClick={fn()} disabled focusableWhenDisabled>\n    Build now\n  </Button>\n);",
+          "template": [
+            "const FocusableWhenDisabled = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "focusableWhenDisabled",
+              "text": " focusableWhenDisabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "disabled",
+                "focusableWhenDisabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Build now",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "core-button--long-content": {
+          "id": "core-button--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"column\" style={{ width: 180 }}>\n        <Button {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"column\" style={{ width: 180 }}>\n        <Button {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-button--with-icon": {
+          "id": "core-button--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => <Button onClick={fn()}>{[ICON, 'Add shelf']}</Button>;",
+          "template": [
+            "const WithIcon = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "onClick",
+              "text": " onClick={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onClick",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{[ICON, 'Add shelf']}"
+            },
+            "</Button>;"
+          ],
+          "warning": "Incomplete snippet: `ICON` could not be resolved statically."
+        },
+        "core-button--narrow-row": {
+          "id": "core-button--narrow-row",
+          "name": "Narrow Row",
+          "snippet": "const NarrowRow = () => (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>\n        <div role=\"group\" aria-label=\"As they are\" style={NARROW_ROW}>\n            <Button>Preview changes</Button>\n            <Button>Import now</Button>\n        </div>\n        <div role=\"group\" aria-label=\"In wrappers\" style={NARROW_ROW}>\n            <div style={{ minWidth: 0 }}>\n                <Button>Preview changes</Button>\n            </div>\n            <div style={{ minWidth: 0 }}>\n                <Button>Import now</Button>\n            </div>\n        </div>\n    </div>\n);",
+          "template": [
+            "const NarrowRow = () => (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>\n        <div role=\"group\" aria-label=\"As they are\" style={NARROW_ROW}>\n            <Button>Preview changes</Button>\n            <Button>Import now</Button>\n        </div>\n        <div role=\"group\" aria-label=\"In wrappers\" style={NARROW_ROW}>\n            <div style={{ minWidth: 0 }}>\n                <Button>Preview changes</Button>\n            </div>\n            <div style={{ minWidth: 0 }}>\n                <Button>Import now</Button>\n            </div>\n        </div>\n    </div>\n);"
+          ]
+        },
+        "core-button--form-row": {
+          "id": "core-button--form-row",
+          "name": "Form Row",
+          "snippet": "const FormRow = (properties) => (\n    <div style={{ display: 'flex', flexDirection: 'column' }}>\n        {GROUNDS.map(({ name, fill }) => (\n            <div\n                key={name}\n                role=\"group\"\n                aria-label={name}\n                style={{ ...FORM_ROW, background: fill }}\n            >\n                <Input aria-label=\"Shelf\" defaultValue=\"Ferns\" />\n                <Button {...properties} />\n                <Button disabled>Build now</Button>\n            </div>\n        ))}\n    </div>\n);",
+          "template": [
+            "const FormRow = (properties) => (\n    <div style={{ display: 'flex', flexDirection: 'column' }}>\n        {GROUNDS.map(({ name, fill }) => (\n            <div\n                key={name}\n                role=\"group\"\n                aria-label={name}\n                style={{ ...FORM_ROW, background: fill }}\n            >\n                <Input aria-label=\"Shelf\" defaultValue=\"Ferns\" />\n                <Button {...properties} />\n                <Button disabled>Build now</Button>\n            </div>\n        ))}\n    </div>\n);"
+          ]
+        },
+        "core-button--all-parts": {
+          "id": "core-button--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <div style={ROW}>\n        <Button>Cancel</Button>\n        <Button variant=\"primary\">\n            {ICON}\n            Save\n        </Button>\n    </div>\n);",
+          "template": [
+            "const AllParts = () => (\n    <div style={ROW}>\n        <Button>Cancel</Button>\n        <Button variant=\"primary\">\n            {ICON}\n            Save\n        </Button>\n    </div>\n);"
+          ]
+        },
+        "core-button--both-modes": {
+          "id": "core-button--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => (\n    <ModeSplit>\n        <div style={ROW}>\n            <Button variant=\"primary\">Save</Button>\n            <Button>Retry</Button>\n            <Button variant=\"ghost\">Show all 36 plants</Button>\n            <Button variant=\"danger\">Clear shelf</Button>\n        </div>\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = () => (\n    <ModeSplit>\n        <div style={ROW}>\n            <Button variant=\"primary\">Save</Button>\n            <Button>Retry</Button>\n            <Button variant=\"ghost\">Show all 36 plants</Button>\n            <Button variant=\"danger\">Clear shelf</Button>\n        </div>\n    </ModeSplit>\n);"
+          ]
+        },
+        "core-button--in-context": {
+          "id": "core-button--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => seasonalShelves;",
+          "template": [
+            "const InContext = () => seasonalShelves;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

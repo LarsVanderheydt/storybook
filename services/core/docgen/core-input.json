@@ -1,0 +1,133 @@
+{
+  "components": {
+    "core-input": {
+      "id": "core-input",
+      "path": "./src/core/Input/Input.stories.tsx",
+      "name": "Input",
+      "description": "A native text input; inside a `Field` it takes the Field's id, disabled and invalid state, and is described by the caller's ids, then the field's hint and error.\nThe frame and the invalid mark always render, so clearing an error does not remount the input and drop focus; the mark is aria-hidden, and Field's words carry the state.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/core/Input/Input.tsx",
+        "props": {
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Lands on `.ui-input__frame`, so a width, flex or margin moves the field and its mark together; `--ui-input-*` hooks set here reach the input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProperties",
+              "fileName": "src/core/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Input/Input.tsx"
+              }
+            ]
+          },
+          "leading": {
+            "name": "leading",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A decorative glyph before the value, such as a search icon; always aria-hidden, so it never names the field and holds nothing interactive.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProperties",
+              "fileName": "src/core/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Input/Input.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string, event: ChangeEvent<HTMLInputElement, Element>) => void"
+            },
+            "description": "Called with the new value on every change, after `onChange`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProperties",
+              "fileName": "src/core/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Input/Input.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "InputHTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 309
+          }
+        ]
+      },
+      "argTypes": {
+        "style": {
+          "name": "style",
+          "description": "Lands on `.ui-input__frame`, so a width, flex or margin moves the field and its mark together; `--ui-input-*` hooks set here reach the input.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "leading": {
+          "name": "leading",
+          "description": "A decorative glyph before the value, such as a search icon; always aria-hidden, so it never names the field and holds nothing interactive.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "Called with the new value on every change, after `onChange`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string, event: ChangeEvent<HTMLInputElement, Element>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string, event: ChangeEvent<HTMLInputElement, Element>) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

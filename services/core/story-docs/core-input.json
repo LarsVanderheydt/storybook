@@ -1,0 +1,245 @@
+{
+  "components": {
+    "core-input": {
+      "id": "core-input",
+      "name": "Input",
+      "path": "./src/core/Input/Input.stories.tsx",
+      "import": "import { Button, Card, Field, Input, ModeSplit } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-input--default": {
+          "id": "core-input--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Input aria-label=\"Seed packet\" placeholder=\"grower/plant\" onChange={fn()} />\n);",
+          "template": [
+            "const Default = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Seed packet\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"grower/plant\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "placeholder",
+                "onChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "core-input--password": {
+          "id": "core-input--password",
+          "name": "Password",
+          "snippet": "const Password = () => (\n  <Input\n    aria-label=\"Door code\"\n    placeholder={undefined}\n    onChange={fn()}\n    type=\"password\"\n  />\n);",
+          "template": [
+            "const Password = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Door code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"password\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "placeholder",
+                "onChange",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-input--disabled": {
+          "id": "core-input--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Input\n    aria-label=\"Seed packet\"\n    placeholder=\"grower/plant\"\n    onChange={fn()}\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Seed packet\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"grower/plant\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "placeholder",
+                "onChange",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-input--invalid": {
+          "id": "core-input--invalid",
+          "name": "Invalid",
+          "snippet": "const Invalid = () => invalid;",
+          "template": [
+            "const Invalid = () => invalid;"
+          ]
+        },
+        "core-input--read-only": {
+          "id": "core-input--read-only",
+          "name": "Read Only",
+          "snippet": "const ReadOnly = () => readOnly;",
+          "template": [
+            "const ReadOnly = () => readOnly;"
+          ]
+        },
+        "core-input--long-content": {
+          "id": "core-input--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 240 }}>\n        <Input {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 240 }}>\n        <Input {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-input--leading": {
+          "id": "core-input--leading",
+          "name": "Leading",
+          "snippet": "const Leading = () => (\n  <Input\n    aria-label=\"Search plants\"\n    placeholder=\"Search plants\"\n    onChange={fn()}\n    type=\"search\"\n    leading={<svg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" fill=\"none\">\n        <circle\n            cx=\"6\"\n            cy=\"6\"\n            r=\"4.25\"\n            stroke=\"currentColor\"\n            strokeWidth=\"1.5\"\n        />\n        <path\n            d=\"M9.25 9.25 12.5 12.5\"\n            stroke=\"currentColor\"\n            strokeWidth=\"1.5\"\n        />\n    </svg>}\n  />\n);",
+          "template": [
+            "const Leading = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Search plants\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Search plants\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n    onChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leading",
+              "text": "\n    leading={<svg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" fill=\"none\">\n        <circle\n            cx=\"6\"\n            cy=\"6\"\n            r=\"4.25\"\n            stroke=\"currentColor\"\n            strokeWidth=\"1.5\"\n        />\n        <path\n            d=\"M9.25 9.25 12.5 12.5\"\n            stroke=\"currentColor\"\n            strokeWidth=\"1.5\"\n        />\n    </svg>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "placeholder",
+                "onChange",
+                "type",
+                "leading"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-input--all-parts": {
+          "id": "core-input--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <Field label=\"Seed packet\" hint={HINT} error={ERROR}>\n        <Input defaultValue=\"hillside/lavendr\" leading={searchGlyph} />\n    </Field>\n);",
+          "template": [
+            "const AllParts = () => (\n    <Field label=\"Seed packet\" hint={HINT} error={ERROR}>\n        <Input defaultValue=\"hillside/lavendr\" leading={searchGlyph} />\n    </Field>\n);"
+          ]
+        },
+        "core-input--both-modes": {
+          "id": "core-input--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => (\n    <ModeSplit>\n        <div style={COLUMN}>\n            {potSize}\n            <Field label=\"Seed packet\" hint={HINT}>\n                <Input placeholder=\"grower/plant\" />\n            </Field>\n            {invalid}\n            {readOnly}\n        </div>\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = () => (\n    <ModeSplit>\n        <div style={COLUMN}>\n            {potSize}\n            <Field label=\"Seed packet\" hint={HINT}>\n                <Input placeholder=\"grower/plant\" />\n            </Field>\n            {invalid}\n            {readOnly}\n        </div>\n    </ModeSplit>\n);"
+          ]
+        },
+        "core-input--in-context": {
+          "id": "core-input--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => seedOrder;",
+          "template": [
+            "const InContext = () => seedOrder;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
