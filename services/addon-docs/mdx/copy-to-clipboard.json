@@ -1,0 +1,18 @@
+{
+  "components": {
+    "copy-to-clipboard": {
+      "id": "copy-to-clipboard",
+      "name": "copy-to-clipboard",
+      "docs": {
+        "copy-to-clipboard--docs": {
+          "id": "copy-to-clipboard--docs",
+          "name": "Docs",
+          "path": "./src/hooks/CopyToClipboard.mdx",
+          "title": "Copy to clipboard",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './CopyToClipboard.stories';\n\n<Meta of={Stories} />\n\n# Copy to clipboard\n\n`useCopyToClipboard` puts text on the clipboard and tells the component how that\nwent. It draws nothing and announces nothing: the component decides what the\nuser sees and hears.\n\n<Canvas of={Stories.OrderLink} sourceState=\"none\" />\n\n```tsx\nimport { Button, useCopyToClipboard } from '@lsvt/ui';\n\nconst CopyOrderLink = ({ url }: { url: string }) => {\n    const { status, copy } = useCopyToClipboard();\n    return (\n        <>\n            <Button onClick={() => void copy(url)}>Copy order link</Button>\n            <span role=\"status\">\n                {status === 'copied' && 'Copied'}\n                {status === 'failed' && 'Copy failed'}\n            </span>\n        </>\n    );\n};\n```\n\n`status` is `idle`, `copied` or `failed`. Call `copy` from a click or a key\npress, because a browser can refuse a copy that no user action started.\n\n## What it handles\n\n- **Refused or missing clipboard:** browsers leave out `navigator.clipboard` on\n  plain http, and refuse it without permission. The hook then selects the text in\n  a hidden textarea, copies that and gives focus and the text selection back. This\n  also works inside an open modal `<dialog>`. `status` is `failed` only when that\n  copy is refused too, or when the textarea cannot take focus.\n- **Reset:** `copied` and `failed` go back to `idle` after 1.5 seconds.\n- **A second copy:** it starts the 1.5 seconds again. When two copies overlap,\n  only the newest one sets `status`.\n- **Unmount:** no timer is left behind, also when the copy was still running.\n\n## Screen readers\n\nKeep the `role=\"status\"` element on the page from the start, empty while `status`\nis `idle`. Some screen readers skip a region that arrives together with its text.\nTo show the result only on the button, as an icon for example, hide the region\nvisually but not with `display: none`, which hides it from screen readers too.\n\nA second copy within 1.5 seconds leaves the text as it was, so a screen reader may\nnot say it again.\n",
+          "summary": "# Copy to clipboard `useCopyToClipboard` puts text on the clipboard and tells the componen..."
+        }
+      }
+    }
+  }
+}

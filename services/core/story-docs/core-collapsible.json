@@ -1,0 +1,216 @@
+{
+  "components": {
+    "core-collapsible": {
+      "id": "core-collapsible",
+      "name": "Collapsible",
+      "path": "./src/core/Collapsible/Collapsible.stories.tsx",
+      "import": "import { Card, Collapsible, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-collapsible--default": {
+          "id": "core-collapsible--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Collapsible summary=\"Soil mix\">\n    Peat 6 · Sand 5 · Bark 3\n  </Collapsible>\n);",
+          "template": [
+            "const Default = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": " summary=\"Soil mix\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "summary",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Peat 6 · Sand 5 · Bark 3",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        },
+        "core-collapsible--open": {
+          "id": "core-collapsible--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <Collapsible summary=\"Care notes\" defaultOpen>\n    <>\n        <p style={{ margin: 0 }}>{CARE_1}</p>\n        <p style={{ margin: '8px 0 0' }}>{CARE_2}</p>\n    </>\n  </Collapsible>\n);",
+          "template": [
+            "const Open = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": " summary=\"Care notes\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": " defaultOpen",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "summary",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n        <p style={{ margin: 0 }}>{CARE_1}</p>\n        <p style={{ margin: '8px 0 0' }}>{CARE_2}</p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ],
+          "warning": "Incomplete snippet: `CARE_1`, `CARE_2` could not be resolved statically."
+        },
+        "core-collapsible--with-meta": {
+          "id": "core-collapsible--with-meta",
+          "name": "With Meta",
+          "snippet": "const WithMeta = () => (\n  <Collapsible summary=\"Soil mix\" meta=\"14 parts\">\n    Peat 6 · Sand 5 · Bark 3\n  </Collapsible>\n);",
+          "template": [
+            "const WithMeta = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": " summary=\"Soil mix\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": " meta=\"14 parts\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "summary",
+                "meta",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Peat 6 · Sand 5 · Bark 3",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ]
+        },
+        "core-collapsible--lazy": {
+          "id": "core-collapsible--lazy",
+          "name": "Lazy",
+          "snippet": "const Lazy = () => (\n  <Collapsible summary=\"Water by day\" lazy>\n    <div style={CHART}>Chart</div>\n  </Collapsible>\n);",
+          "template": [
+            "const Lazy = () => (\n  <Collapsible",
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": " summary=\"Water by day\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "lazy",
+              "text": " lazy",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "summary",
+                "lazy",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <div style={CHART}>Chart</div>",
+              "space": "\n    "
+            },
+            "\n  </Collapsible>\n);"
+          ],
+          "warning": "Incomplete snippet: `CHART` could not be resolved statically."
+        },
+        "core-collapsible--stack": {
+          "id": "core-collapsible--stack",
+          "name": "Stack",
+          "snippet": "const Stack = () => (\n    <div style={STACK}>\n        <Collapsible summary=\"Soil mix\" meta=\"14 parts\">\n            Peat 6 · Sand 5 · Bark 3\n        </Collapsible>\n        <Collapsible summary=\"Care notes\">{CARE_1}</Collapsible>\n        <Collapsible summary=\"Spring diary\">\n            Repotted twice; the second pot was large enough.\n        </Collapsible>\n    </div>\n);",
+          "template": [
+            "const Stack = () => (\n    <div style={STACK}>\n        <Collapsible summary=\"Soil mix\" meta=\"14 parts\">\n            Peat 6 · Sand 5 · Bark 3\n        </Collapsible>\n        <Collapsible summary=\"Care notes\">{CARE_1}</Collapsible>\n        <Collapsible summary=\"Spring diary\">\n            Repotted twice; the second pot was large enough.\n        </Collapsible>\n    </div>\n);"
+          ]
+        },
+        "core-collapsible--long-content": {
+          "id": "core-collapsible--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Collapsible {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Collapsible {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-collapsible--long-meta": {
+          "id": "core-collapsible--long-meta",
+          "name": "Long Meta",
+          "snippet": "const LongMeta = (properties) => (\n    <div style={NARROW}>\n        <Card>\n            <Collapsible {...properties} />\n        </Card>\n    </div>\n);",
+          "template": [
+            "const LongMeta = (properties) => (\n    <div style={NARROW}>\n        <Card>\n            <Collapsible {...properties} />\n        </Card>\n    </div>\n);"
+          ]
+        },
+        "core-collapsible--all-parts": {
+          "id": "core-collapsible--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <Collapsible summary=\"Soil mix\" meta=\"14 parts\" defaultOpen>\n        Peat 6 · Sand 5 · Bark 3\n    </Collapsible>\n);",
+          "template": [
+            "const AllParts = () => (\n    <Collapsible summary=\"Soil mix\" meta=\"14 parts\" defaultOpen>\n        Peat 6 · Sand 5 · Bark 3\n    </Collapsible>\n);"
+          ]
+        },
+        "core-collapsible--both-modes": {
+          "id": "core-collapsible--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;"
+          ]
+        },
+        "core-collapsible--in-context": {
+          "id": "core-collapsible--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <Card title=\"Plant 27 · Boston fern, north bench\">\n            <div style={FOLDS}>\n                <Collapsible summary=\"Soil mix\" meta=\"14 parts\">\n                    Peat 6 · Sand 3 · Bark 2 · Clay 2 · Grit 1\n                </Collapsible>\n                <Collapsible summary=\"Care notes\" defaultOpen>\n                    <p style={{ margin: 0 }}>{CARE_1}</p>\n                    <p style={{ margin: '8px 0 0' }}>{CARE_2}</p>\n                </Collapsible>\n                <Collapsible summary=\"Spring diary\" meta=\"3 entries\">\n                    Repotted twice; the second pot was large enough.\n                </Collapsible>\n            </div>\n        </Card>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <Card title=\"Plant 27 · Boston fern, north bench\">\n            <div style={FOLDS}>\n                <Collapsible summary=\"Soil mix\" meta=\"14 parts\">\n                    Peat 6 · Sand 3 · Bark 2 · Clay 2 · Grit 1\n                </Collapsible>\n                <Collapsible summary=\"Care notes\" defaultOpen>\n                    <p style={{ margin: 0 }}>{CARE_1}</p>\n                    <p style={{ margin: '8px 0 0' }}>{CARE_2}</p>\n                </Collapsible>\n                <Collapsible summary=\"Spring diary\" meta=\"3 entries\">\n                    Repotted twice; the second pot was large enough.\n                </Collapsible>\n            </div>\n        </Card>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

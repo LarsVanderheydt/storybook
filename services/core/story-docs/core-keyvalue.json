@@ -1,0 +1,120 @@
+{
+  "components": {
+    "core-keyvalue": {
+      "id": "core-keyvalue",
+      "name": "KeyValue",
+      "path": "./src/core/KeyValue/KeyValue.stories.tsx",
+      "import": "import { Card, KeyValue, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-keyvalue--default": {
+          "id": "core-keyvalue--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <KeyValue\n    items={[\n        { key: 'Shelf label', label: 'Shelf label', value: 'north_bench' },\n        { key: 'Pots on the shelf', label: 'Pots on the shelf', value: '17' },\n        { key: 'Pots on order', label: 'Pots on order', value: 'None' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <KeyValue",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        { key: 'Shelf label', label: 'Shelf label', value: 'north_bench' },\n        { key: 'Pots on the shelf', label: 'Pots on the shelf', value: '17' },\n        { key: 'Pots on order', label: 'Pots on order', value: 'None' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-keyvalue--empty": {
+          "id": "core-keyvalue--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <KeyValue items={[]} />;",
+          "template": [
+            "const Empty = () => <KeyValue",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": " items={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-keyvalue--inline": {
+          "id": "core-keyvalue--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => (\n  <KeyValue\n    items={[\n        { key: 'Grower', label: 'Grower', value: 'Hill farm' },\n        { key: 'Ordered', label: 'Ordered', value: '3 Mar, 09:20' },\n        { key: 'Travel time', label: 'Travel time', value: '3 h 45 min' },\n    ]}\n    layout=\"inline\"\n  />\n);",
+          "template": [
+            "const Inline = () => (\n  <KeyValue",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        { key: 'Grower', label: 'Grower', value: 'Hill farm' },\n        { key: 'Ordered', label: 'Ordered', value: '3 Mar, 09:20' },\n        { key: 'Travel time', label: 'Travel time', value: '3 h 45 min' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"inline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-keyvalue--long-value": {
+          "id": "core-keyvalue--long-value",
+          "name": "Long Value",
+          "snippet": "const LongValue = (properties) => (\n    <div style={NARROW}>\n        <KeyValue {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongValue = (properties) => (\n    <div style={NARROW}>\n        <KeyValue {...properties} />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `LONG_SHELF_LABEL`, `SOLD_OUT_SIZES` could not be resolved statically."
+        },
+        "core-keyvalue--both-modes": {
+          "id": "core-keyvalue--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{fernList}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{fernList}</ModeSplit>;"
+          ]
+        },
+        "core-keyvalue--in-context": {
+          "id": "core-keyvalue--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <Card title=\"Boston fern\">\n            <KeyValue items={FERN_PANEL} />\n        </Card>\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <Card title=\"Boston fern\">\n            <KeyValue items={FERN_PANEL} />\n        </Card>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

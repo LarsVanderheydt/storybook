@@ -1,0 +1,18 @@
+{
+  "components": {
+    "core-visuallyhidden": {
+      "id": "core-visuallyhidden",
+      "name": "core-visuallyhidden",
+      "docs": {
+        "core-visuallyhidden--docs": {
+          "id": "core-visuallyhidden--docs",
+          "name": "Docs",
+          "path": "./src/core/VisuallyHidden/VisuallyHidden.mdx",
+          "title": "Core/VisuallyHidden",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as Stories from './VisuallyHidden.stories';\nimport rules from './VisuallyHidden.rules.md?raw';\nimport { DocHeader } from '../../../.storybook/docs/DocHeader';\nimport { RulesSection } from '../../../.storybook/docs/RulesSection';\nimport { ContractTable } from '../../../.storybook/docs/ContractTable';\nimport { Snippets } from '../../../.storybook/docs/Snippets';\n\n<Meta of={Stories} />\n\n<DocHeader rules={rules} />\n\n## In context\n\nThe button shows nothing new when you press it. A screen reader says how many\nplants are watered.\n\n<Canvas of={Stories.StatusLine} />\n\n## Anatomy\n\n<RulesSection rules={rules} heading=\"Anatomy\" />\n\n## Choosing a variant\n\n<RulesSection rules={rules} heading=\"Choosing a variant\" />\n\n## When to use\n\n<RulesSection rules={rules} heading=\"When to use\" />\n\n## Content\n\n<RulesSection rules={rules} heading=\"Content\" />\n\n## Accessibility\n\n<RulesSection rules={rules} heading=\"Accessibility\" />\n\nA status line that stays mounted, with only its text behind a condition:\n\n```tsx\nimport { VisuallyHidden } from '@lsvt/ui';\n\nconst WateredLine = ({ watered }: { watered: number }) => (\n    <VisuallyHidden as=\"p\" role=\"status\">\n        {watered > 0 && `Plants watered: ${watered}`}\n    </VisuallyHidden>\n);\n```\n\n## Props\n\n<Canvas of={Stories.Default} />\n\n<Canvas of={Stories.Caption} />\n\n<Canvas of={Stories.Heading} />\n\n<div className=\"crew-docs-scroll\">\n    <Controls of={Stories.Default} />\n</div>\n\n## Related\n\n<RulesSection rules={rules} heading=\"Related\" />\n\n## For agents\n\n<ContractTable rules={rules} />\n\n<Snippets rules={rules} />\n",
+          "summary": "## In context The button shows nothing new when you press it. A screen reader says how man..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "components": {
+    "core-progress": {
+      "id": "core-progress",
+      "name": "Progress",
+      "path": "./src/core/Progress/Progress.stories.tsx",
+      "import": "import { ModeSplit, Progress } from '@lsvt/ui';",
+      "stories": {
+        "core-progress--default": {
+          "id": "core-progress--default",
+          "name": "Default",
+          "snippet": "const Default = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const Default = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--inline": {
+          "id": "core-progress--inline",
+          "name": "Inline",
+          "snippet": "const Inline = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const Inline = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--inline-long-label": {
+          "id": "core-progress--inline-long-label",
+          "name": "Inline Long Label",
+          "snippet": "const InlineLongLabel = (properties) => (\n    <div style={NARROW}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const InlineLongLabel = (properties) => (\n    <div style={NARROW}>\n        <Progress {...properties} />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `LONG_LABEL` could not be resolved statically."
+        },
+        "core-progress--indeterminate": {
+          "id": "core-progress--indeterminate",
+          "name": "Indeterminate",
+          "snippet": "const Indeterminate = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const Indeterminate = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--zero": {
+          "id": "core-progress--zero",
+          "name": "Zero",
+          "snippet": "const Zero = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const Zero = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--complete": {
+          "id": "core-progress--complete",
+          "name": "Complete",
+          "snippet": "const Complete = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const Complete = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--long-content": {
+          "id": "core-progress--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div style={NARROW}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--all-parts": {
+          "id": "core-progress--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);",
+          "template": [
+            "const AllParts = (properties) => (\n    <div style={WIDE}>\n        <Progress {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-progress--both-modes": {
+          "id": "core-progress--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{pair}</ModeSplit>;"
+          ]
+        },
+        "core-progress--in-context": {
+          "id": "core-progress--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <section aria-label=\"Uploads\" style={SCREEN}>\n        {ROWS.map((row) => (\n            <div key={row.label} style={ROW}>\n                <Progress label={row.label} value={row.value} />\n            </div>\n        ))}\n    </section>\n);",
+          "template": [
+            "const InContext = () => (\n    <section aria-label=\"Uploads\" style={SCREEN}>\n        {ROWS.map((row) => (\n            <div key={row.label} style={ROW}>\n                <Progress label={row.label} value={row.value} />\n            </div>\n        ))}\n    </section>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

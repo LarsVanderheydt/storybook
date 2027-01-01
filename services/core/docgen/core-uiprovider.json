@@ -1,0 +1,210 @@
+{
+  "components": {
+    "core-uiprovider": {
+      "id": "core-uiprovider",
+      "path": "./src/core/UiProvider/UiProvider.stories.tsx",
+      "name": "UiProvider",
+      "description": "Theme root of an",
+      "jsDocTags": {
+        "lsvt": [
+          "/ui subtree: sets the `data-mode` and `data-density`\nthe themes key their tokens on, and mounts the portal host last inside that\nroot, so a portalled overlay takes the same tokens as the content it\nbelongs to."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "UiProvider",
+        "exportName": "UiProvider",
+        "filePath": "src/core/UiProvider/UiProvider.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/UiProvider/UiProvider.tsx"
+              }
+            ]
+          },
+          "mode": {
+            "name": "mode",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\" | \"system\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                },
+                {
+                  "value": "\"system\""
+                }
+              ]
+            },
+            "description": "Colour mode of the subtree and its portals.",
+            "defaultValue": {
+              "value": "'system'"
+            },
+            "parent": {
+              "name": "UiProviderProperties",
+              "fileName": "src/core/UiProvider/UiProvider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/UiProvider/UiProvider.tsx"
+              }
+            ]
+          },
+          "density": {
+            "name": "density",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"compact\" | \"comfortable\"",
+              "value": [
+                {
+                  "value": "\"compact\""
+                },
+                {
+                  "value": "\"comfortable\""
+                }
+              ]
+            },
+            "description": "Density of the subtree and its portals.",
+            "defaultValue": {
+              "value": "'compact'"
+            },
+            "parent": {
+              "name": "UiProviderProperties",
+              "fileName": "src/core/UiProvider/UiProvider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/UiProvider/UiProvider.tsx"
+              }
+            ]
+          },
+          "nonce": {
+            "name": "nonce",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSP nonce for any `<style>` the package injects; read with `useUiNonce`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "UiProviderProperties",
+              "fileName": "src/core/UiProvider/UiProvider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/UiProvider/UiProvider.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 275
+          }
+        ]
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "mode": {
+          "name": "mode",
+          "description": "Colour mode of the subtree and its portals.",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\" | \"system\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark",
+              "system"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\" | \"system\""
+            },
+            "defaultValue": {
+              "summary": "'system'"
+            }
+          }
+        },
+        "density": {
+          "name": "density",
+          "description": "Density of the subtree and its portals.",
+          "type": {
+            "required": false,
+            "raw": "\"compact\" | \"comfortable\"",
+            "name": "enum",
+            "value": [
+              "compact",
+              "comfortable"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"compact\" | \"comfortable\""
+            },
+            "defaultValue": {
+              "summary": "'compact'"
+            }
+          }
+        },
+        "nonce": {
+          "name": "nonce",
+          "description": "CSP nonce for any `<style>` the package injects; read with `useUiNonce`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

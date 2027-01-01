@@ -1,0 +1,230 @@
+{
+  "components": {
+    "core-card": {
+      "id": "core-card",
+      "path": "./src/core/Card/Card.stories.tsx",
+      "name": "Card",
+      "description": "A flat surface grouping related content. The head renders when `title` or\n`action` is set; without either the card is the body alone, as a KPI tile.\nA `section` with no accessible name, so a page of cards is not a page of\nregions; pass `aria-labelledby` to make one a region.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Card",
+        "exportName": "Card",
+        "filePath": "src/core/Card/Card.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The card's content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Card/Card.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Heading of the card, rendered as an `h2`: sentence case, at most five words, no full stop. An empty string counts as no title.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProperties",
+              "fileName": "src/core/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Card/Card.tsx"
+              }
+            ]
+          },
+          "question": {
+            "name": "question",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The question the card answers, under the title; shown only when the head renders.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProperties",
+              "fileName": "src/core/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Card/Card.tsx"
+              }
+            ]
+          },
+          "questionId": {
+            "name": "questionId",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Id of the question, so a control in the body can `aria-describedby` it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProperties",
+              "fileName": "src/core/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Card/Card.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One control at the right of the head, such as a ghost `Button`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProperties",
+              "fileName": "src/core/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Card/Card.tsx"
+              }
+            ]
+          },
+          "foot": {
+            "name": "foot",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Meta or the card's own commit, under a hairline; rendered when truthy.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProperties",
+              "fileName": "src/core/Card/Card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Card/Card.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 275
+          }
+        ]
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The card's content.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Heading of the card, rendered as an `h2`: sentence case, at most five words, no full stop. An empty string counts as no title.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "question": {
+          "name": "question",
+          "description": "The question the card answers, under the title; shown only when the head renders.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "questionId": {
+          "name": "questionId",
+          "description": "Id of the question, so a control in the body can `aria-describedby` it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "One control at the right of the head, such as a ghost `Button`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "foot": {
+          "name": "foot",
+          "description": "Meta or the card's own commit, under a hairline; rendered when truthy.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

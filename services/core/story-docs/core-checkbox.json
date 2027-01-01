@@ -1,0 +1,209 @@
+{
+  "components": {
+    "core-checkbox": {
+      "id": "core-checkbox",
+      "name": "Checkbox",
+      "path": "./src/core/Checkbox/Checkbox.stories.tsx",
+      "import": "import { Button, Checkbox, ModeSplit } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-checkbox--default": {
+          "id": "core-checkbox--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Checkbox label=\"Email me the order list\" onCheckedChange={fn()} />\n);",
+          "template": [
+            "const Default = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Email me the order list\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": " onCheckedChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "core-checkbox--checked": {
+          "id": "core-checkbox--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => (\n  <Checkbox\n    label=\"Email me the order list\"\n    onCheckedChange={fn()}\n    defaultChecked\n  />\n);",
+          "template": [
+            "const Checked = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Email me the order list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": "\n    onCheckedChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange",
+                "defaultChecked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-checkbox--disabled": {
+          "id": "core-checkbox--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Checkbox label=\"Email me the order list\" onCheckedChange={fn()} disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Email me the order list\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": " onCheckedChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "core-checkbox--disabled-checked": {
+          "id": "core-checkbox--disabled-checked",
+          "name": "Disabled Checked",
+          "snippet": "const DisabledChecked = () => (\n  <Checkbox\n    label=\"Email me the order list\"\n    onCheckedChange={fn()}\n    disabled\n    defaultChecked\n  />\n);",
+          "template": [
+            "const DisabledChecked = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Email me the order list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": "\n    onCheckedChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": "\n    defaultChecked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange",
+                "disabled",
+                "defaultChecked"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-checkbox--disabled-with-reason": {
+          "id": "core-checkbox--disabled-with-reason",
+          "name": "Disabled With Reason",
+          "snippet": "const DisabledWithReason = (properties) => (\n    <>\n        <Checkbox {...properties} />\n        <p id={REASON_ID} style={{ margin: 0 }}>\n            {REASON}\n        </p>\n    </>\n);",
+          "template": [
+            "const DisabledWithReason = (properties) => (\n    <>\n        <Checkbox {...properties} />\n        <p id={REASON_ID} style={{ margin: 0 }}>\n            {REASON}\n        </p>\n    </>\n);"
+          ]
+        },
+        "core-checkbox--long-content": {
+          "id": "core-checkbox--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Checkbox {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Checkbox {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-checkbox--all-parts": {
+          "id": "core-checkbox--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => <Checkbox label={LABEL} defaultChecked />;",
+          "template": [
+            "const AllParts = () => <Checkbox label={LABEL} defaultChecked />;"
+          ]
+        },
+        "core-checkbox--both-modes": {
+          "id": "core-checkbox--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => (\n    <ModeSplit>\n        <div style={COLUMN}>\n            <Checkbox label={LABEL} />\n            <Checkbox label=\"Show my shop on the map\" defaultChecked />\n        </div>\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = () => (\n    <ModeSplit>\n        <div style={COLUMN}>\n            <Checkbox label={LABEL} />\n            <Checkbox label=\"Show my shop on the map\" defaultChecked />\n        </div>\n    </ModeSplit>\n);"
+          ]
+        },
+        "core-checkbox--in-context": {
+          "id": "core-checkbox--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <Settings />\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <Settings />\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

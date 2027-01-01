@@ -1,0 +1,194 @@
+{
+  "components": {
+    "core-menu": {
+      "id": "core-menu",
+      "name": "Menu<string>",
+      "path": "./src/core/Menu/Menu.stories.tsx",
+      "import": "import { Button, Card, Menu, MenuList, ModeSplit } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-menu--default": {
+          "id": "core-menu--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Menu\n    label=\"More actions for Fern\"\n    items={[\n        { id: 'move', label: 'Move', note: 'To another shelf' },\n        {\n            id: 'repot',\n            label: 'Repot',\n            note: 'Uses one pot',\n            disabledReason: 'No pots left.',\n        },\n        { id: 'archive', label: 'Archive', note: 'Off the shelf list' },\n    ]}\n    onPick={fn()}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"More actions for Fern\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        { id: 'move', label: 'Move', note: 'To another shelf' },\n        {\n            id: 'repot',\n            label: 'Repot',\n            note: 'Uses one pot',\n            disabledReason: 'No pots left.',\n        },\n        { id: 'archive', label: 'Archive', note: 'Off the shelf list' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPick",
+              "text": "\n    onPick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "items",
+                "onPick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-menu--labels-only": {
+          "id": "core-menu--labels-only",
+          "name": "Labels Only",
+          "snippet": "const LabelsOnly = () => (\n  <Menu\n    label=\"More actions for Fern\"\n    items={['Move', 'Repot', 'Archive'].map((label) => ({\n        id: label.toLowerCase(),\n        label,\n    }))}\n    onPick={fn()}\n  />\n);",
+          "template": [
+            "const LabelsOnly = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"More actions for Fern\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={['Move', 'Repot', 'Archive'].map((label) => ({\n        id: label.toLowerCase(),\n        label,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPick",
+              "text": "\n    onPick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "items",
+                "onPick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-menu--long-content": {
+          "id": "core-menu--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = () => (\n  <Menu\n    label=\"More actions for Fern\"\n    items={[\n        {\n            id: 'move',\n            label: 'Move to the north bench of the second greenhouse',\n            note: 'The plant keeps its label and its watering schedule, and leaves the shelf it stands on.',\n        },\n        ...ITEMS.slice(1),\n    ]}\n    onPick={fn()}\n  />\n);",
+          "template": [
+            "const LongContent = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"More actions for Fern\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        {\n            id: 'move',\n            label: 'Move to the north bench of the second greenhouse',\n            note: 'The plant keeps its label and its watering schedule, and leaves the shelf it stands on.',\n        },\n        ...ITEMS.slice(1),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPick",
+              "text": "\n    onPick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "items",
+                "onPick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `ITEMS` could not be resolved statically."
+        },
+        "core-menu--all-off": {
+          "id": "core-menu--all-off",
+          "name": "All Off",
+          "snippet": "const AllOff = () => (\n  <Menu\n    label=\"More actions for Fern\"\n    items={[\n        {\n            id: 'move',\n            label: 'Move',\n            disabledReason: 'Every shelf is full.',\n        },\n        { id: 'repot', label: 'Repot', disabledReason: 'No pots left.' },\n        {\n            id: 'archive',\n            label: 'Archive',\n            disabledReason: 'Fern is archived.',\n        },\n    ]}\n    onPick={fn()}\n  />\n);",
+          "template": [
+            "const AllOff = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"More actions for Fern\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        {\n            id: 'move',\n            label: 'Move',\n            disabledReason: 'Every shelf is full.',\n        },\n        { id: 'repot', label: 'Repot', disabledReason: 'No pots left.' },\n        {\n            id: 'archive',\n            label: 'Archive',\n            disabledReason: 'Fern is archived.',\n        },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPick",
+              "text": "\n    onPick={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "items",
+                "onPick"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-menu--all-parts": {
+          "id": "core-menu--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => drawn(LABEL);",
+          "template": [
+            "const AllParts = () => drawn(LABEL);"
+          ]
+        },
+        "core-menu--both-modes": {
+          "id": "core-menu--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{drawn(LABEL)}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{drawn(LABEL)}</ModeSplit>;"
+          ]
+        },
+        "core-menu--in-context": {
+          "id": "core-menu--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = ({ onPick }) => (\n    <div style={SCREEN}>\n        <Template onPick={onPick} />\n    </div>\n);",
+          "template": [
+            "const InContext = ({ onPick }) => (\n    <div style={SCREEN}>\n        <Template onPick={onPick} />\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,193 @@
+{
+  "components": {
+    "core-collapsible": {
+      "id": "core-collapsible",
+      "path": "./src/core/Collapsible/Collapsible.stories.tsx",
+      "name": "Collapsible",
+      "description": "A native disclosure: a `details` whose `summary` the user opens to show the\nbody. The open state is the browser's; React mirrors it only so `lazy` can\nmount the body on open.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Collapsible",
+        "exportName": "Collapsible",
+        "filePath": "src/core/Collapsible/Collapsible.tsx",
+        "props": {
+          "summary": {
+            "name": "summary",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The always-visible line: a noun phrase naming what is inside, phrasing content only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleProperties",
+              "fileName": "src/core/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Muted text after the summary, e.g. a count (\"14 parts\").",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleProperties",
+              "fileName": "src/core/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the fold starts open; the user's toggles own it after that.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CollapsibleProperties",
+              "fileName": "src/core/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "lazy": {
+            "name": "lazy",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Mount the body only while open, so a chart never measures a hidden, zero-size host.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "CollapsibleProperties",
+              "fileName": "src/core/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Collapsible/Collapsible.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The body.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapsibleProperties",
+              "fileName": "src/core/Collapsible/Collapsible.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Collapsible/Collapsible.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "summary": {
+          "name": "summary",
+          "description": "The always-visible line: a noun phrase naming what is inside, phrasing content only.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Muted text after the summary, e.g. a count (\"14 parts\").",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Whether the fold starts open; the user's toggles own it after that.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "lazy": {
+          "name": "lazy",
+          "description": "Mount the body only while open, so a chart never measures a hidden, zero-size host.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The body.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

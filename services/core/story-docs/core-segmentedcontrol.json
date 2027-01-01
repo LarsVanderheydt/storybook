@@ -1,0 +1,198 @@
+{
+  "components": {
+    "core-segmentedcontrol": {
+      "id": "core-segmentedcontrol",
+      "name": "SegmentedControl",
+      "path": "./src/core/SegmentedControl/SegmentedControl.stories.tsx",
+      "import": "import { ModeSplit, SegmentedControl } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-segmentedcontrol--default": {
+          "id": "core-segmentedcontrol--default",
+          "name": "Default",
+          "snippet": "const Default = (properties) => (\n    <div>\n        <Controlled {...properties} />\n        <References />\n    </div>\n);",
+          "template": [
+            "const Default = (properties) => (\n    <div>\n        <Controlled {...properties} />\n        <References />\n    </div>\n);"
+          ]
+        },
+        "core-segmentedcontrol--uncontrolled": {
+          "id": "core-segmentedcontrol--uncontrolled",
+          "name": "Uncontrolled",
+          "snippet": "const Uncontrolled = () => (\n  <SegmentedControl\n    label=\"Show plants\"\n    options={[\n        { value: 'all', label: 'All', count: 2571 },\n        { value: 'ready', label: 'Ready to ship', count: 2183 },\n        { value: 'water', label: 'Needs water', count: 388 },\n    ]}\n    value={undefined}\n    onValueChange={fn()}\n    defaultValue=\"ready\"\n  />\n);",
+          "template": [
+            "const Uncontrolled = () => (\n  <SegmentedControl",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Show plants\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n        { value: 'all', label: 'All', count: 2571 },\n        { value: 'ready', label: 'Ready to ship', count: 2183 },\n        { value: 'water', label: 'Needs water', count: 388 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"ready\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "value",
+                "onValueChange",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-segmentedcontrol--none-checked": {
+          "id": "core-segmentedcontrol--none-checked",
+          "name": "None Checked",
+          "snippet": "const NoneChecked = () => (\n  <SegmentedControl\n    label=\"Show plants\"\n    options={[\n        { value: 'all', label: 'All', count: 2571 },\n        { value: 'ready', label: 'Ready to ship', count: 2183 },\n        { value: 'water', label: 'Needs water', count: 388 },\n    ]}\n    value={undefined}\n    onValueChange={fn()}\n  />\n);",
+          "template": [
+            "const NoneChecked = () => (\n  <SegmentedControl",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Show plants\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n        { value: 'all', label: 'All', count: 2571 },\n        { value: 'ready', label: 'Ready to ship', count: 2183 },\n        { value: 'water', label: 'Needs water', count: 388 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "value",
+                "onValueChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-segmentedcontrol--disabled": {
+          "id": "core-segmentedcontrol--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = (properties) => <Controlled {...properties} />;",
+          "template": [
+            "const Disabled = (properties) => <Controlled {...properties} />;"
+          ]
+        },
+        "core-segmentedcontrol--narrow-box": {
+          "id": "core-segmentedcontrol--narrow-box",
+          "name": "Narrow Box",
+          "snippet": "const NarrowBox = (properties) => (\n    <div style={NARROW_BOX}>\n        <Controlled {...properties} />\n    </div>\n);",
+          "template": [
+            "const NarrowBox = (properties) => (\n    <div style={NARROW_BOX}>\n        <Controlled {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-segmentedcontrol--all-parts": {
+          "id": "core-segmentedcontrol--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n  <SegmentedControl\n    label=\"Show plants\"\n    options={[\n        { value: 'all', label: 'All', count: 2571 },\n        { value: 'ready', label: 'Ready to ship', count: 2183 },\n        { value: 'water', label: 'Needs water', count: 388 },\n    ]}\n    value=\"all\"\n    onValueChange={fn()}\n  />\n);",
+          "template": [
+            "const AllParts = () => (\n  <SegmentedControl",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Show plants\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n        { value: 'all', label: 'All', count: 2571 },\n        { value: 'ready', label: 'Ready to ship', count: 2183 },\n        { value: 'water', label: 'Needs water', count: 388 },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onValueChange",
+              "text": "\n    onValueChange={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "value",
+                "onValueChange"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-segmentedcontrol--both-modes": {
+          "id": "core-segmentedcontrol--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => (\n    <ModeSplit>\n        <SegmentedControl label=\"Show plants\" options={SHOW} value=\"all\" />\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = () => (\n    <ModeSplit>\n        <SegmentedControl label=\"Show plants\" options={SHOW} value=\"all\" />\n    </ModeSplit>\n);"
+          ]
+        },
+        "core-segmentedcontrol--in-context": {
+          "id": "core-segmentedcontrol--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <section aria-label=\"Unsold plants\" style={SCREEN}>\n        <h2 style={{ margin: 0, fontSize: 'var(--ui-fs)' }}>\n            Unsold plants\n        </h2>\n        <Controlled label=\"Show plants\" options={SHOW} value=\"all\" />\n    </section>\n);",
+          "template": [
+            "const InContext = () => (\n    <section aria-label=\"Unsold plants\" style={SCREEN}>\n        <h2 style={{ margin: 0, fontSize: 'var(--ui-fs)' }}>\n            Unsold plants\n        </h2>\n        <Controlled label=\"Show plants\" options={SHOW} value=\"all\" />\n    </section>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

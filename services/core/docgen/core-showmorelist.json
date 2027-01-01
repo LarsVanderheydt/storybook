@@ -1,0 +1,266 @@
+{
+  "components": {
+    "core-showmorelist": {
+      "id": "core-showmorelist",
+      "path": "./src/core/ShowMoreList/ShowMoreList.stories.tsx",
+      "name": "KeyList",
+      "description": "A list that shows its first `cap` items, and the rest once its button is\npressed. Opening moves focus to the first revealed item, so reading goes on\nwhere it stopped. Closing leaves focus where the press put it: on the button,\nexcept after a click in Safari, which focuses no clicked button. It scrolls\nno further than it takes to keep the button in view. The list always starts\nclosed; a new React `key` closes it again.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ShowMoreList",
+        "exportName": "ShowMoreList",
+        "filePath": "src/core/ShowMoreList/ShowMoreList.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "readonly Item[]",
+              "element": {
+                "name": "Item"
+              }
+            },
+            "description": "Every item, already in display order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          },
+          "itemKey": {
+            "name": "itemKey",
+            "required": true,
+            "type": {
+              "name": "(item: Item) => string"
+            },
+            "description": "An item's React key, unique within the list.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          },
+          "renderItem": {
+            "name": "renderItem",
+            "required": true,
+            "type": {
+              "name": "(item: Item) => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          },
+          "cap": {
+            "name": "cap",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "How many items show while the list is closed; rounded down, at least 1. With no more items than this there is no button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The list's accessible name, saying what the items are (\"Keys this site builds\"); not shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          },
+          "moreLabel": {
+            "name": "moreLabel",
+            "required": false,
+            "type": {
+              "name": "(hidden: number) => string"
+            },
+            "description": "The button's text while `hidden` items are hidden; defaults to \"Show 33 more\".",
+            "defaultValue": {
+              "value": "(hidden: number): string =>\n    `Show ${formatNumber(hidden)} more`"
+            },
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          },
+          "lessLabel": {
+            "name": "lessLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The button's text while every item shows.",
+            "defaultValue": {
+              "value": "'Show fewer'"
+            },
+            "parent": {
+              "name": "ShowMoreListProperties",
+              "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/ShowMoreList/ShowMoreList.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "Item"
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "Every item, already in display order.",
+          "type": {
+            "required": true,
+            "raw": "readonly Item[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Item"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly Item[]"
+            }
+          }
+        },
+        "itemKey": {
+          "name": "itemKey",
+          "description": "An item's React key, unique within the list.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(item: Item) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: Item) => string"
+            }
+          }
+        },
+        "renderItem": {
+          "name": "renderItem",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(item: Item) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(item: Item) => ReactNode"
+            }
+          }
+        },
+        "cap": {
+          "name": "cap",
+          "description": "How many items show while the list is closed; rounded down, at least 1. With no more items than this there is no button.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The list's accessible name, saying what the items are (\"Keys this site builds\"); not shown.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "moreLabel": {
+          "name": "moreLabel",
+          "description": "The button's text while `hidden` items are hidden; defaults to \"Show 33 more\".",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(hidden: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(hidden: number) => string"
+            },
+            "defaultValue": {
+              "summary": "(hidden: number): string =>\n    `Show ${formatNumber(hidden)} more`"
+            }
+          }
+        },
+        "lessLabel": {
+          "name": "lessLabel",
+          "description": "The button's text while every item shows.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Show fewer'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

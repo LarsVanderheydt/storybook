@@ -1,0 +1,114 @@
+{
+  "components": {
+    "core-visuallyhidden": {
+      "id": "core-visuallyhidden",
+      "path": "./src/core/VisuallyHidden/VisuallyHidden.stories.tsx",
+      "name": "VisuallyHidden",
+      "description": "Text that a screen reader reads and nobody sees. It takes no space in the\nlayout.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "VisuallyHidden",
+        "exportName": "VisuallyHidden",
+        "filePath": "src/core/VisuallyHidden/VisuallyHidden.tsx",
+        "props": {
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"span\" | \"div\" | \"p\" | \"caption\" | \"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+              "value": [
+                {
+                  "value": "\"span\""
+                },
+                {
+                  "value": "\"div\""
+                },
+                {
+                  "value": "\"p\""
+                },
+                {
+                  "value": "\"caption\""
+                },
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"h6\""
+                }
+              ]
+            },
+            "description": "The element to render, `span` by default. Keep it the same between renders: another element is a new DOM node, which a live region does not survive.",
+            "defaultValue": {
+              "value": "'span'"
+            },
+            "parent": {
+              "name": "VisuallyHiddenProperties",
+              "fileName": "src/core/VisuallyHidden/VisuallyHidden.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/VisuallyHidden/VisuallyHidden.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 275
+          }
+        ]
+      },
+      "argTypes": {
+        "as": {
+          "name": "as",
+          "description": "The element to render, `span` by default. Keep it the same between renders: another element is a new DOM node, which a live region does not survive.",
+          "type": {
+            "required": false,
+            "raw": "\"span\" | \"div\" | \"p\" | \"caption\" | \"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\"",
+            "name": "enum",
+            "value": [
+              "span",
+              "div",
+              "p",
+              "caption",
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "h6"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"span\" | \"div\" | \"p\" | \"caption\" | \"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"h6\""
+            },
+            "defaultValue": {
+              "summary": "'span'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

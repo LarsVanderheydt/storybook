@@ -1,0 +1,126 @@
+{
+  "components": {
+    "core-menu": {
+      "id": "core-menu",
+      "path": "./src/core/Menu/Menu.stories.tsx",
+      "name": "Menu<string>",
+      "description": "A ⋯ button that opens a list of further actions. Enter, Space, Down and a\nclick open it on the first item that is on; Down and Up move and wrap, past\nthe items that are off. Escape and a pick close it and return focus to the\nbutton; Tab closes it and goes on from there, and a press outside closes it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Menu",
+        "exportName": "Menu",
+        "filePath": "src/core/Menu/Menu.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The accessible name of the button and the menu, saying what the actions are for (\"More actions for Fern\"); not shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProperties",
+              "fileName": "src/core/Menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Menu/Menu.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "readonly MenuItem<Id>[]",
+              "element": {
+                "name": "MenuItem<Id>"
+              }
+            },
+            "description": "The actions, in display order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProperties",
+              "fileName": "src/core/Menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Menu/Menu.tsx"
+              }
+            ]
+          },
+          "onPick": {
+            "name": "onPick",
+            "required": true,
+            "type": {
+              "name": "(id: Id) => void"
+            },
+            "description": "Called with the picked item's `id`, after the menu closed and focus went back to the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProperties",
+              "fileName": "src/core/Menu/Menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Menu/Menu.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "Id extends string = string"
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "The accessible name of the button and the menu, saying what the actions are for (\"More actions for Fern\"); not shown.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "The actions, in display order.",
+          "type": {
+            "required": true,
+            "raw": "readonly MenuItem<Id>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MenuItem<Id>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly MenuItem<Id>[]"
+            }
+          }
+        },
+        "onPick": {
+          "name": "onPick",
+          "description": "Called with the picked item's `id`, after the menu closed and focus went back to the button.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: Id) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: Id) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

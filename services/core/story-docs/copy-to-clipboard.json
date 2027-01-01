@@ -1,0 +1,38 @@
+{
+  "components": {
+    "copy-to-clipboard": {
+      "id": "copy-to-clipboard",
+      "name": "CopyOrderLink",
+      "path": "./src/hooks/CopyToClipboard.stories.tsx",
+      "import": "import { Button } from '@lsvt/ui';",
+      "stories": {
+        "copy-to-clipboard--order-link": {
+          "id": "copy-to-clipboard--order-link",
+          "name": "Order Link",
+          "snippet": "const OrderLink = () => (\n  <CopyOrderLink url=\"https://shop.example/orders/1042\" />\n);",
+          "template": [
+            "const OrderLink = () => (\n  <CopyOrderLink",
+            {
+              "kind": "attr",
+              "arg": "url",
+              "text": " url=\"https://shop.example/orders/1042\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "url"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

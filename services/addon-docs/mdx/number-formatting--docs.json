@@ -1,0 +1,18 @@
+{
+  "components": {
+    "number-formatting--docs": {
+      "id": "number-formatting--docs",
+      "name": "number-formatting--docs",
+      "docs": {
+        "number-formatting--docs": {
+          "id": "number-formatting--docs",
+          "name": "Docs",
+          "path": "./src/format/NumberFormatting.mdx",
+          "title": "Number formatting",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { FormatTable } from '../../.storybook/docs/FormatTable';\nimport { formatMoney, formatNumber, formatPercent } from './formatNumber';\n\n<Meta title=\"Number formatting\" />\n\n# Number formatting\n\nThree plain functions turn a number into the text a page shows: `formatNumber`\nfor counts, `formatMoney` for amounts and `formatPercent` for ratios. They always\nprint US English, whatever language the browser is set to.\n\n```tsx\nimport { formatMoney, formatNumber, formatPercent } from '@lsvt/ui';\n\n<td>{formatMoney(order.total)}</td>\n<Badge variant=\"warn\" title={`${formatNumber(late)} orders are late`}>Late</Badge>\n```\n\n## What they print\n\n<FormatTable\n    label=\"What each call prints\"\n    head={['Call', 'Prints', 'Note']}\n    rows={[\n        ['formatNumber(12400)', formatNumber(12400), 'Grouped from 1,000.'],\n        ['formatMoney(1234.5)', formatMoney(1234.5), 'US dollars with cents, unless you say otherwise.'],\n        ['formatMoney(2055.09, { digits: 0 })', formatMoney(2055.09, { digits: 0 }), <><code>digits</code> sets how many decimals show.</>],\n        [\"formatMoney(1234.5, { currency: 'EUR' })\", formatMoney(1234.5, { currency: 'EUR' }), 'Any ISO 4217 code. It changes the symbol, not the amount.'],\n        ['formatPercent(0.12)', formatPercent(0.12), 'Takes the ratio, not the percentage.'],\n        ['formatPercent(12)', formatPercent(12), 'So 12 means twelve times the whole.'],\n        ['formatPercent(0.125)', formatPercent(0.125), 'Always a whole percent, rounded.'],\n        ['formatMoney(null)', formatMoney(null), 'Null and undefined print a dash.'],\n        ['formatMoney(0)', formatMoney(0), 'Zero is a value, not a missing one.'],\n        ['formatMoney(-0.001)', formatMoney(-0.001), 'No minus on what prints as zero.'],\n        ['formatMoney(1.005)', formatMoney(1.005), 'A half rounds away from zero.'],\n    ]}\n/>\n\n- **Percent:** if your data holds `12` for 12%, divide by 100 first. The function\n  does not guess, because `1` could mean 1% or 100%.\n- **No value:** the dash suits a table cell. A `Stat` with nothing counted leaves\n  out `value` and says why in `hint`, so do not pass it the dash.\n",
+          "summary": "# Number formatting Three plain functions turn a number into the text a page shows: `forma..."
+        }
+      }
+    }
+  }
+}

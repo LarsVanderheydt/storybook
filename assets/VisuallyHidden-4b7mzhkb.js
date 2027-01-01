@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{L as t}from"./iframe-BjeRMX_h.js";var n,r;function i(){return(i=e((()=>{n=t(),r=({as:e=`span`,...t})=>n.jsx(e,{...t,className:`ui-visually-hidden`})})))()}export{i as n,r as t};

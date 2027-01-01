@@ -1,0 +1,97 @@
+{
+  "components": {
+    "core-breadcrumbs": {
+      "id": "core-breadcrumbs",
+      "path": "./src/core/Breadcrumbs/Breadcrumbs.stories.tsx",
+      "name": "Breadcrumbs",
+      "description": "The trail from the top page to the open one, as a labelled `nav` around an\nordered list. The last step is the open page, so it is text with\n`aria-current=\"page\"`, with or without an `href`. Empty `items` renders\nnothing, since an empty landmark leads nowhere.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "src/core/Breadcrumbs/Breadcrumbs.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "readonly BreadcrumbItem[]",
+              "element": {
+                "name": "BreadcrumbItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProperties",
+              "fileName": "src/core/Breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the navigation landmark; not shown.",
+            "defaultValue": {
+              "value": "'Breadcrumb'"
+            },
+            "parent": {
+              "name": "BreadcrumbsProperties",
+              "fileName": "src/core/Breadcrumbs/Breadcrumbs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Breadcrumbs/Breadcrumbs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "readonly BreadcrumbItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "BreadcrumbItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly BreadcrumbItem[]"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Names the navigation landmark; not shown.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Breadcrumb'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

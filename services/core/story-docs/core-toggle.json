@@ -1,0 +1,156 @@
+{
+  "components": {
+    "core-toggle": {
+      "id": "core-toggle",
+      "name": "Toggle",
+      "path": "./src/core/Toggle/Toggle.stories.tsx",
+      "import": "import { Card, ModeSplit, Table, Toggle } from '@lsvt/ui';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "core-toggle--default": {
+          "id": "core-toggle--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Toggle label=\"Water at night\" onCheckedChange={fn()} />;",
+          "template": [
+            "const Default = () => <Toggle",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Water at night\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": " onCheckedChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-toggle--disabled": {
+          "id": "core-toggle--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Toggle label=\"Water at night\" onCheckedChange={fn()} disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Toggle",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Water at night\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": " onCheckedChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "core-toggle--disabled-with-reason": {
+          "id": "core-toggle--disabled-with-reason",
+          "name": "Disabled With Reason",
+          "snippet": "const DisabledWithReason = (toggleProperties) => (\n    <>\n        <p id={REASON_ID}>{REASON}</p>\n        <Toggle {...toggleProperties} />\n    </>\n);",
+          "template": [
+            "const DisabledWithReason = (toggleProperties) => (\n    <>\n        <p id={REASON_ID}>{REASON}</p>\n        <Toggle {...toggleProperties} />\n    </>\n);"
+          ]
+        },
+        "core-toggle--long-content": {
+          "id": "core-toggle--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Toggle {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Toggle {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-toggle--all-parts": {
+          "id": "core-toggle--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => <Toggle label=\"Water at night\" defaultChecked />;",
+          "template": [
+            "const AllParts = () => <Toggle label=\"Water at night\" defaultChecked />;"
+          ]
+        },
+        "core-toggle--both-modes": {
+          "id": "core-toggle--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => (\n    <ModeSplit>\n        <div style={COLUMN}>\n            <Toggle label=\"Water at night\" />\n            <Toggle label=\"Open the roof vents\" defaultChecked />\n        </div>\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = () => (\n    <ModeSplit>\n        <div style={COLUMN}>\n            <Toggle label=\"Water at night\" />\n            <Toggle label=\"Open the roof vents\" defaultChecked />\n        </div>\n    </ModeSplit>\n);"
+          ]
+        },
+        "core-toggle--reduced-motion": {
+          "id": "core-toggle--reduced-motion",
+          "name": "Reduced Motion",
+          "snippet": "const ReducedMotion = () => (\n  <Toggle label=\"Water at night\" onCheckedChange={fn()} />\n);",
+          "template": [
+            "const ReducedMotion = () => (\n  <Toggle",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Water at night\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCheckedChange",
+              "text": " onCheckedChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "onCheckedChange"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "core-toggle--in-context": {
+          "id": "core-toggle--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <Shelves />\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <Shelves />\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

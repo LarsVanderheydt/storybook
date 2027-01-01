@@ -1,0 +1,87 @@
+{
+  "components": {
+    "core-breadcrumbs": {
+      "id": "core-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "./src/core/Breadcrumbs/Breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumbs, Card, KeyValue, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-breadcrumbs--default": {
+          "id": "core-breadcrumbs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Breadcrumbs\n    items={[\n        { label: 'Overview', href: '#overview' },\n        { label: '@acme/plant-shop' },\n    ]}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        { label: 'Overview', href: '#overview' },\n        { label: '@acme/plant-shop' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-breadcrumbs--deep": {
+          "id": "core-breadcrumbs--deep",
+          "name": "Deep",
+          "snippet": "const Deep = () => (\n  <Breadcrumbs\n    items={[\n        { label: 'Overview', href: '#overview' },\n        { label: 'Greenhouse' },\n        { label: 'Shelves', href: '#shelves' },\n        { label: 'Ferns' },\n    ]}\n  />\n);",
+          "template": [
+            "const Deep = () => (\n  <Breadcrumbs",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={[\n        { label: 'Overview', href: '#overview' },\n        { label: 'Greenhouse' },\n        { label: 'Shelves', href: '#shelves' },\n        { label: 'Ferns' },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-breadcrumbs--long-content": {
+          "id": "core-breadcrumbs--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Breadcrumbs {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ width: 320 }}>\n        <Breadcrumbs {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-breadcrumbs--both-modes": {
+          "id": "core-breadcrumbs--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = (properties) => (\n    <ModeSplit>\n        <div style={{ display: 'grid', gap: 8 }}>\n            {GROUNDS.map((ground) => (\n                <div\n                    key={ground}\n                    style={{ padding: 12, background: `var(${ground})` }}\n                >\n                    <Breadcrumbs {...properties} label={ground} />\n                </div>\n            ))}\n        </div>\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = (properties) => (\n    <ModeSplit>\n        <div style={{ display: 'grid', gap: 8 }}>\n            {GROUNDS.map((ground) => (\n                <div\n                    key={ground}\n                    style={{ padding: 12, background: `var(${ground})` }}\n                >\n                    <Breadcrumbs {...properties} label={ground} />\n                </div>\n            ))}\n        </div>\n    </ModeSplit>\n);"
+          ]
+        },
+        "core-breadcrumbs--in-context": {
+          "id": "core-breadcrumbs--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = (properties) => (\n    <div style={SCREEN}>\n        <div>\n            <Breadcrumbs {...properties} />\n            <h4\n                style={{\n                    margin: '4px 0 0',\n                    fontSize: 16,\n                    overflowWrap: 'anywhere',\n                }}\n            >\n                {LONG_NAME}\n            </h4>\n        </div>\n        <Card title=\"Plant shop\">\n            <KeyValue\n                items={[\n                    {\n                        key: 'pots',\n                        label: 'Pots on the shelf',\n                        value: '17',\n                    },\n                    {\n                        key: 'order',\n                        label: 'Pots on order',\n                        value: 'None',\n                    },\n                ]}\n            />\n        </Card>\n    </div>\n);",
+          "template": [
+            "const InContext = (properties) => (\n    <div style={SCREEN}>\n        <div>\n            <Breadcrumbs {...properties} />\n            <h4\n                style={{\n                    margin: '4px 0 0',\n                    fontSize: 16,\n                    overflowWrap: 'anywhere',\n                }}\n            >\n                {LONG_NAME}\n            </h4>\n        </div>\n        <Card title=\"Plant shop\">\n            <KeyValue\n                items={[\n                    {\n                        key: 'pots',\n                        label: 'Pots on the shelf',\n                        value: '17',\n                    },\n                    {\n                        key: 'order',\n                        label: 'Pots on order',\n                        value: 'None',\n                    },\n                ]}\n            />\n        </Card>\n    </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

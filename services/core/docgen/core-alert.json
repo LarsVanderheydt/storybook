@@ -1,0 +1,160 @@
+{
+  "components": {
+    "core-alert": {
+      "id": "core-alert",
+      "path": "./src/core/Alert/Alert.stories.tsx",
+      "name": "Alert",
+      "description": "Inline message box. `bad` and `warn` use `role=\"alert\"` so assistive tech\ninterrupts; `info` and `ok` use the polite `role=\"status\"` since they need\nno immediate action.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Alert",
+        "exportName": "Alert",
+        "filePath": "src/core/Alert/Alert.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The message: one or two sentences, at most one link.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"info\" | \"ok\" | \"warn\" | \"bad\"",
+              "value": [
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"ok\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"bad\""
+                }
+              ]
+            },
+            "description": "Tone of the message; also sets the live-region role.",
+            "defaultValue": {
+              "value": "'info'"
+            },
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/core/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Alert/Alert.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional short heading above the body: at most four words, no full stop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AlertProperties",
+              "fileName": "src/core/Alert/Alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Alert/Alert.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/.pnpm/@types+react@19.3.4/node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes"
+            ],
+            "count": 274
+          }
+        ]
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The message: one or two sentences, at most one link.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Tone of the message; also sets the live-region role.",
+          "type": {
+            "required": false,
+            "raw": "\"info\" | \"ok\" | \"warn\" | \"bad\"",
+            "name": "enum",
+            "value": [
+              "info",
+              "ok",
+              "warn",
+              "bad"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"ok\" | \"warn\" | \"bad\""
+            },
+            "defaultValue": {
+              "summary": "'info'"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Optional short heading above the body: at most four words, no full stop.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

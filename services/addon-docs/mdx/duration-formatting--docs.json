@@ -1,0 +1,18 @@
+{
+  "components": {
+    "duration-formatting--docs": {
+      "id": "duration-formatting--docs",
+      "name": "duration-formatting--docs",
+      "docs": {
+        "duration-formatting--docs": {
+          "id": "duration-formatting--docs",
+          "name": "Docs",
+          "path": "./src/format/DurationFormatting.mdx",
+          "title": "Duration formatting",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { FormatTable } from '../../.storybook/docs/FormatTable';\nimport { formatDuration } from './formatDuration';\n\n<Meta title=\"Duration formatting\" />\n\n# Duration formatting\n\n`formatDuration` turns a length of time in milliseconds into the text a page\nshows, from seconds up to days. It prints the two largest units and drops the\nrest, so a long wait reads `4d 3h` and not `99h 16m`.\n\n```tsx\nimport { formatDuration } from '@lsvt/ui';\n\n<td>{formatDuration(build.durationMs)}</td>\n<p>Waiting for {formatDuration(now - Date.parse(order.placedAt), { smallest: 'minute' })}</p>\n```\n\n## What it prints\n\n<FormatTable\n    label=\"What each call prints\"\n    head={['Call', 'Prints', 'Note']}\n    rows={[\n        ['formatDuration(31_000)', formatDuration(31_000), 'Seconds alone under a minute.'],\n        ['formatDuration(139_000)', formatDuration(139_000), 'Minutes keep their seconds.'],\n        ['formatDuration(3_900_000)', formatDuration(3_900_000), 'From an hour, seconds are gone.'],\n        ['formatDuration(357_360_000)', formatDuration(357_360_000), 'From 24 hours, days and hours.'],\n        [\"formatDuration(139_000, { smallest: 'minute' })\", formatDuration(139_000, { smallest: 'minute' }), <><code>smallest</code> leaves the seconds out.</>],\n        [\"formatDuration(31_000, { smallest: 'minute' })\", formatDuration(31_000, { smallest: 'minute' }), 'Under a minute, it says so.'],\n        ['formatDuration(59_900)', formatDuration(59_900), 'Always rounded down.'],\n        ['formatDuration(7_200_000)', formatDuration(7_200_000), 'A zero second unit stays.'],\n        ['formatDuration(0)', formatDuration(0), 'Zero is a value, not a missing one.'],\n        ['formatDuration(-5000)', formatDuration(-5000), 'A negative counts as zero.'],\n        ['formatDuration(null)', formatDuration(null), 'Null and undefined print a dash.'],\n        [\"formatDuration(Date.parse('soon'))\", formatDuration(Date.parse('soon')), 'So does NaN, which a bad date gives.'],\n    ]}\n/>\n\n- **Waits:** pass `smallest: 'minute'` for a wait that can last hours, so the\n  text does not change every second. Leave it out where the seconds matter, such\n  as a build's length, finished or still running.\n- **Days:** a day is 24 hours of elapsed time, not a date on the calendar.\n",
+          "summary": "# Duration formatting `formatDuration` turns a length of time in milliseconds into the tex..."
+        }
+      }
+    }
+  }
+}

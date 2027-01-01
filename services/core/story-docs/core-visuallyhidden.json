@@ -1,0 +1,45 @@
+{
+  "components": {
+    "core-visuallyhidden": {
+      "id": "core-visuallyhidden",
+      "name": "VisuallyHidden",
+      "path": "./src/core/VisuallyHidden/VisuallyHidden.stories.tsx",
+      "import": "import { Button, VisuallyHidden } from '@lsvt/ui';",
+      "stories": {
+        "core-visuallyhidden--default": {
+          "id": "core-visuallyhidden--default",
+          "name": "Default",
+          "snippet": "const Default = (properties) => (\n    <span>\n        <VisuallyHidden {...properties} />4 min\n    </span>\n);",
+          "template": [
+            "const Default = (properties) => (\n    <span>\n        <VisuallyHidden {...properties} />4 min\n    </span>\n);"
+          ]
+        },
+        "core-visuallyhidden--caption": {
+          "id": "core-visuallyhidden--caption",
+          "name": "Caption",
+          "snippet": "const Caption = () => (\n    <table>\n        <VisuallyHidden as=\"caption\">Plants by greenhouse</VisuallyHidden>\n        <thead>\n            <tr>\n                <th scope=\"col\">Greenhouse</th>\n                <th scope=\"col\">Plants</th>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>North</td>\n                <td>42</td>\n            </tr>\n        </tbody>\n    </table>\n);",
+          "template": [
+            "const Caption = () => (\n    <table>\n        <VisuallyHidden as=\"caption\">Plants by greenhouse</VisuallyHidden>\n        <thead>\n            <tr>\n                <th scope=\"col\">Greenhouse</th>\n                <th scope=\"col\">Plants</th>\n            </tr>\n        </thead>\n        <tbody>\n            <tr>\n                <td>North</td>\n                <td>42</td>\n            </tr>\n        </tbody>\n    </table>\n);"
+          ]
+        },
+        "core-visuallyhidden--heading": {
+          "id": "core-visuallyhidden--heading",
+          "name": "Heading",
+          "snippet": "const Heading = () => (\n    <section>\n        <VisuallyHidden as=\"h2\">Plants to water</VisuallyHidden>\n        <ul style={{ margin: 0 }}>\n            <li>Fern</li>\n            <li>Basil</li>\n        </ul>\n    </section>\n);",
+          "template": [
+            "const Heading = () => (\n    <section>\n        <VisuallyHidden as=\"h2\">Plants to water</VisuallyHidden>\n        <ul style={{ margin: 0 }}>\n            <li>Fern</li>\n            <li>Basil</li>\n        </ul>\n    </section>\n);"
+          ]
+        },
+        "core-visuallyhidden--status-line": {
+          "id": "core-visuallyhidden--status-line",
+          "name": "Status Line",
+          "snippet": "const StatusLine = () => <WaterPlants />;",
+          "template": [
+            "const StatusLine = () => <WaterPlants />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

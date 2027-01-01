@@ -1,0 +1,14 @@
+{
+  "components": {
+    "copy-to-clipboard": {
+      "id": "copy-to-clipboard",
+      "path": "./src/hooks/CopyToClipboard.stories.tsx",
+      "name": "CopyOrderLink",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component import found",
+        "message": "No component file found for the \"CopyOrderLink\" component.\nsrc/hooks/CopyToClipboard.stories.tsx: (20:0)\n> 20 | const meta = preview.meta({\n     | ^\n\n./src/hooks/CopyToClipboard.stories.tsx:\nimport { expect, fn, userEvent, waitFor } from 'storybook/test';\n\nimport preview from '../../.storybook/preview';\nimport { Button } from '../core/Button/Button';\nimport { useCopyToClipboard } from './useCopyToClipboard';\n\nconst CopyOrderLink = ({ url }: { url: string }) => {\n    const { status, copy } = useCopyToClipboard();\n    return (\n        <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>\n            <Button onClick={() => void copy(url)}>Copy order link</Button>\n            <span role=\"status\">\n                {status === 'copied' && 'Copied'}\n                {status === 'failed' && 'Copy failed'}\n            </span>\n        </div>\n    );\n};\n\nconst meta = preview.meta({\n    title: 'Copy to clipboard',\n    component: CopyOrderLink,\n    args: { url: 'https://shop.example/orders/1042' },\n});\n\nexport const OrderLink = meta.story({});\n\nOrderLink.test(\n    'a click copies the link and says so in the status region',\n    async ({ args, canvas }) => {\n        const writeText = fn().mockResolvedValue(undefined);\n        Object.defineProperty(navigator, 'clipboard', {\n            value: { writeText },\n            configurable: true,\n        });\n        const region = canvas.getByRole('status');\n        await expect(region).toBeEmptyDOMElement();\n        await userEvent.click(canvas.getByRole('button'));\n        await expect(writeText).toHaveBeenCalledWith(args.url);\n        await waitFor(() => expect(region).toHaveTextContent(/^Copied$/));\n    },\n);\n"
+      }
+    }
+  }
+}

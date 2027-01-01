@@ -1,0 +1,61 @@
+{
+  "components": {
+    "core-uiprovider": {
+      "id": "core-uiprovider",
+      "name": "UiProvider",
+      "path": "./src/core/UiProvider/UiProvider.stories.tsx",
+      "import": "import { PortalProbe, UiProvider } from '@lsvt/ui';",
+      "stories": {
+        "core-uiprovider--default": {
+          "id": "core-uiprovider--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <UiProvider mode=\"light\" density=\"comfortable\">\n    The build ran against the last commit.\n  </UiProvider>\n);",
+          "template": [
+            "const Default = () => (\n  <UiProvider",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "density",
+              "text": " density=\"comfortable\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "density",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The build ran against the last commit.",
+              "space": "\n    "
+            },
+            "\n  </UiProvider>\n);"
+          ]
+        },
+        "core-uiprovider--with-portal": {
+          "id": "core-uiprovider--with-portal",
+          "name": "With Portal",
+          "snippet": "const WithPortal = (properties) => (\n    <>\n        <span\n            data-testid=\"light-reference\"\n            data-mode=\"light\"\n            style={{ background: 'var(--ui-surface)' }}\n        />\n        <UiProvider {...properties}>\n            <PortalProbe>Portalled into the provider</PortalProbe>\n        </UiProvider>\n    </>\n);",
+          "template": [
+            "const WithPortal = (properties) => (\n    <>\n        <span\n            data-testid=\"light-reference\"\n            data-mode=\"light\"\n            style={{ background: 'var(--ui-surface)' }}\n        />\n        <UiProvider {...properties}>\n            <PortalProbe>Portalled into the provider</PortalProbe>\n        </UiProvider>\n    </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,110 @@
+{
+  "components": {
+    "core-badge": {
+      "id": "core-badge",
+      "name": "Badge",
+      "path": "./src/core/Badge/Badge.stories.tsx",
+      "import": "import { Badge, ModeSplit } from '@lsvt/ui';",
+      "stories": {
+        "core-badge--variants": {
+          "id": "core-badge--variants",
+          "name": "Variants",
+          "snippet": "const Variants = () => variants;",
+          "template": [
+            "const Variants = () => variants;"
+          ]
+        },
+        "core-badge--default": {
+          "id": "core-badge--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Badge variant=\"ok\">In stock</Badge>;",
+          "template": [
+            "const Default = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"ok\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "In stock"
+            },
+            "</Badge>;"
+          ]
+        },
+        "core-badge--long-content": {
+          "id": "core-badge--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = () => (\n  <Badge variant=\"neutral\">\n    Not labelled since the last delivery\n  </Badge>\n);",
+          "template": [
+            "const LongContent = () => (\n  <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Not labelled since the last delivery",
+              "space": "\n    "
+            },
+            "\n  </Badge>\n);"
+          ]
+        },
+        "core-badge--all-parts": {
+          "id": "core-badge--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n    <div style={ROW}>\n        <Badge variant=\"ok\">In stock</Badge>\n        <Badge variant=\"neutral\">Not labelled</Badge>\n    </div>\n);",
+          "template": [
+            "const AllParts = () => (\n    <div style={ROW}>\n        <Badge variant=\"ok\">In stock</Badge>\n        <Badge variant=\"neutral\">Not labelled</Badge>\n    </div>\n);"
+          ]
+        },
+        "core-badge--both-modes": {
+          "id": "core-badge--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = () => <ModeSplit>{variants}</ModeSplit>;",
+          "template": [
+            "const BothModes = () => <ModeSplit>{variants}</ModeSplit>;"
+          ]
+        },
+        "core-badge--in-context": {
+          "id": "core-badge--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => plantsTable;",
+          "template": [
+            "const InContext = () => plantsTable;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

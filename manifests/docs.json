@@ -1,0 +1,58 @@
+{
+  "v": 1,
+  "docs": {
+    "overview--docs": {
+      "id": "overview--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/overview--docs.json#/components/overview--docs/docs/overview--docs"
+      },
+      "title": "Overview"
+    },
+    "build-your-own-theme--docs": {
+      "id": "build-your-own-theme--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/build-your-own-theme--docs.json#/components/build-your-own-theme--docs/docs/build-your-own-theme--docs"
+      },
+      "title": "Build your own theme",
+      "summary": "# Build your own theme The package has two themes, `plain` and `dune`. A theme is one CSS ..."
+    },
+    "docs-mcp-server--docs": {
+      "id": "docs-mcp-server--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/docs-mcp-server--docs.json#/components/docs-mcp-server--docs/docs/docs-mcp-server--docs"
+      },
+      "title": "Docs MCP server",
+      "summary": "# Docs MCP server `@lsvt/ui` ships an MCP server with its own docs. A coding agent asks it..."
+    },
+    "duration-formatting--docs": {
+      "id": "duration-formatting--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/duration-formatting--docs.json#/components/duration-formatting--docs/docs/duration-formatting--docs"
+      },
+      "title": "Duration formatting",
+      "summary": "# Duration formatting `formatDuration` turns a length of time in milliseconds into the tex..."
+    },
+    "number-formatting--docs": {
+      "id": "number-formatting--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/number-formatting--docs.json#/components/number-formatting--docs/docs/number-formatting--docs"
+      },
+      "title": "Number formatting",
+      "summary": "# Number formatting Three plain functions turn a number into the text a page shows: `forma..."
+    },
+    "testing--docs": {
+      "id": "testing--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/testing--docs.json#/components/testing--docs/docs/testing--docs"
+      },
+      "title": "Testing",
+      "summary": "# Testing harnesses `@lsvt/ui/testing` holds one harness per component: a plain function t..."
+    }
+  }
+}

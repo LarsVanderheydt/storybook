@@ -1,0 +1,331 @@
+{
+  "components": {
+    "core-showmorelist": {
+      "id": "core-showmorelist",
+      "name": "KeyList",
+      "path": "./src/core/ShowMoreList/ShowMoreList.stories.tsx",
+      "import": "import { Card, KeyValue, Link, ModeSplit, ShowMoreList } from '@lsvt/ui';",
+      "stories": {
+        "core-showmorelist--default": {
+          "id": "core-showmorelist--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ShowMoreList\n    items={PLANTS.flatMap((plant) =>\n        ['small', 'medium', 'large'].map((size) => `pot_label_${plant}_${size}`),\n    )}\n    itemKey={(key: string) => key}\n    renderItem={(key: string) => key}\n    cap={12}\n    label=\"Keys of the pot labels\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ShowMoreList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={PLANTS.flatMap((plant) =>\n        ['small', 'medium', 'large'].map((size) => `pot_label_${plant}_${size}`),\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemKey",
+              "text": "\n    itemKey={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "renderItem",
+              "text": "\n    renderItem={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cap",
+              "text": "\n    cap={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Keys of the pot labels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "itemKey",
+                "renderItem",
+                "cap",
+                "label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `PLANTS` could not be resolved statically."
+        },
+        "core-showmorelist--expanded": {
+          "id": "core-showmorelist--expanded",
+          "name": "Expanded",
+          "snippet": "const Expanded = () => (\n  <ShowMoreList\n    items={PLANTS.flatMap((plant) =>\n        ['small', 'medium', 'large'].map((size) => `pot_label_${plant}_${size}`),\n    )}\n    itemKey={(key: string) => key}\n    renderItem={(key: string) => key}\n    cap={12}\n    label=\"Keys of the pot labels\"\n  />\n);",
+          "template": [
+            "const Expanded = () => (\n  <ShowMoreList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={PLANTS.flatMap((plant) =>\n        ['small', 'medium', 'large'].map((size) => `pot_label_${plant}_${size}`),\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemKey",
+              "text": "\n    itemKey={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "renderItem",
+              "text": "\n    renderItem={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cap",
+              "text": "\n    cap={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Keys of the pot labels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "itemKey",
+                "renderItem",
+                "cap",
+                "label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `PLANTS` could not be resolved statically."
+        },
+        "core-showmorelist--at-cap": {
+          "id": "core-showmorelist--at-cap",
+          "name": "At Cap",
+          "snippet": "const AtCap = () => (\n  <ShowMoreList\n    items={LABEL_KEYS.slice(0, 12)}\n    itemKey={(key: string) => key}\n    renderItem={(key: string) => key}\n    cap={12}\n    label=\"Keys of the pot labels\"\n  />\n);",
+          "template": [
+            "const AtCap = () => (\n  <ShowMoreList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={LABEL_KEYS.slice(0, 12)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemKey",
+              "text": "\n    itemKey={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "renderItem",
+              "text": "\n    renderItem={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cap",
+              "text": "\n    cap={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Keys of the pot labels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "itemKey",
+                "renderItem",
+                "cap",
+                "label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `LABEL_KEYS` could not be resolved statically."
+        },
+        "core-showmorelist--labelled": {
+          "id": "core-showmorelist--labelled",
+          "name": "Labelled",
+          "snippet": "const Labelled = () => (\n  <ShowMoreList\n    items={Array.from(\n        { length: 45 },\n        (_, index) => `pot_label_${index + 1}`,\n    )}\n    itemKey={(key: string) => key}\n    renderItem={(key: string) => key}\n    cap={12}\n    label=\"Keys of the pot labels\"\n    moreLabel={(hidden: number) =>\n        `Show ${hidden} more ${hidden === 1 ? 'key' : 'keys'}`}\n    lessLabel=\"Show fewer keys\"\n  />\n);",
+          "template": [
+            "const Labelled = () => (\n  <ShowMoreList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={Array.from(\n        { length: 45 },\n        (_, index) => `pot_label_${index + 1}`,\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemKey",
+              "text": "\n    itemKey={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "renderItem",
+              "text": "\n    renderItem={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cap",
+              "text": "\n    cap={12}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Keys of the pot labels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "moreLabel",
+              "text": "\n    moreLabel={(hidden: number) =>\n        `Show ${hidden} more ${hidden === 1 ? 'key' : 'keys'}`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lessLabel",
+              "text": "\n    lessLabel=\"Show fewer keys\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "itemKey",
+                "renderItem",
+                "cap",
+                "label",
+                "moreLabel",
+                "lessLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "core-showmorelist--columns": {
+          "id": "core-showmorelist--columns",
+          "name": "Columns",
+          "snippet": "const Columns = (properties) => (\n    <div\n        style={\n            {\n                maxWidth: 1100,\n                '--ui-show-more-list-columns': '400px auto',\n            } as CSSProperties\n        }\n    >\n        <KeyList {...properties} />\n    </div>\n);",
+          "template": [
+            "const Columns = (properties) => (\n    <div\n        style={\n            {\n                maxWidth: 1100,\n                '--ui-show-more-list-columns': '400px auto',\n            } as CSSProperties\n        }\n    >\n        <KeyList {...properties} />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `PLANTS` could not be resolved statically."
+        },
+        "core-showmorelist--long-content": {
+          "id": "core-showmorelist--long-content",
+          "name": "Long Content",
+          "snippet": "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ ...NARROW, padding: '0 16px' }}>\n        <KeyList {...properties} />\n    </div>\n);",
+          "template": [
+            "const LongContent = (properties) => (\n    <div data-testid=\"frame\" style={{ ...NARROW, padding: '0 16px' }}>\n        <KeyList {...properties} />\n    </div>\n);"
+          ]
+        },
+        "core-showmorelist--all-parts": {
+          "id": "core-showmorelist--all-parts",
+          "name": "All Parts",
+          "snippet": "const AllParts = () => (\n  <ShowMoreList\n    items={PLANTS.flatMap((plant) =>\n        ['small', 'medium', 'large'].map((size) => `pot_label_${plant}_${size}`),\n    )}\n    itemKey={(key: string) => key}\n    renderItem={(key: string) => key}\n    cap={3}\n    label=\"Keys of the pot labels\"\n  />\n);",
+          "template": [
+            "const AllParts = () => (\n  <ShowMoreList",
+            {
+              "kind": "attr",
+              "arg": "items",
+              "text": "\n    items={PLANTS.flatMap((plant) =>\n        ['small', 'medium', 'large'].map((size) => `pot_label_${plant}_${size}`),\n    )}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "itemKey",
+              "text": "\n    itemKey={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "renderItem",
+              "text": "\n    renderItem={(key: string) => key}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "cap",
+              "text": "\n    cap={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Keys of the pot labels\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "itemKey",
+                "renderItem",
+                "cap",
+                "label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `PLANTS` could not be resolved statically."
+        },
+        "core-showmorelist--both-modes": {
+          "id": "core-showmorelist--both-modes",
+          "name": "Both Modes",
+          "snippet": "const BothModes = (properties) => (\n    <ModeSplit>\n        <div style={{ display: 'grid', gap: 8 }}>\n            {GROUNDS.map((ground) => (\n                <div\n                    key={ground}\n                    style={{ padding: 12, background: `var(${ground})` }}\n                >\n                    <KeyList {...properties} label={ground} cap={3} />\n                </div>\n            ))}\n        </div>\n    </ModeSplit>\n);",
+          "template": [
+            "const BothModes = (properties) => (\n    <ModeSplit>\n        <div style={{ display: 'grid', gap: 8 }}>\n            {GROUNDS.map((ground) => (\n                <div\n                    key={ground}\n                    style={{ padding: 12, background: `var(${ground})` }}\n                >\n                    <KeyList {...properties} label={ground} cap={3} />\n                </div>\n            ))}\n        </div>\n    </ModeSplit>\n);"
+          ],
+          "warning": "Incomplete snippet: `PLANTS` could not be resolved statically."
+        },
+        "core-showmorelist--in-context": {
+          "id": "core-showmorelist--in-context",
+          "name": "In Context",
+          "snippet": "const InContext = () => (\n    <div style={SCREEN}>\n        <Template />\n    </div>\n);",
+          "template": [
+            "const InContext = () => (\n    <div style={SCREEN}>\n        <Template />\n    </div>\n);"
+          ],
+          "warning": "Incomplete snippet: `PLANTS` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,335 @@
+{
+  "components": {
+    "core-stat": {
+      "id": "core-stat",
+      "path": "./src/core/Stat/Stat.stories.tsx",
+      "name": "Stat",
+      "description": "One headline figure on a flat tile: the label, the value with an optional\nbadge beside it, the delta and hint on one line, then `children`. The row is\nalways rendered so a tile with no value keeps its neighbours' height.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Stat",
+        "exportName": "Stat",
+        "filePath": "src/core/Stat/Stat.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "A noun phrase in sentence case, no colon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The figure, preformatted by the caller (\"1,350\"), or a node that draws it; omitted when nothing was counted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "unit": {
+            "name": "unit",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Drawn small after the value, e.g. \"%\" or \"days\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "delta": {
+            "name": "delta",
+            "required": false,
+            "type": {
+              "name": "{ direction: StatDeltaDirection; text: string; }"
+            },
+            "description": "What changed; `text` carries the sign and unit (\"+2.4 pts on last week\").",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"good\" | \"bad\" | \"neutral\"",
+              "value": [
+                {
+                  "value": "\"good\""
+                },
+                {
+                  "value": "\"bad\""
+                },
+                {
+                  "value": "\"neutral\""
+                }
+              ]
+            },
+            "description": "Whether the delta is good news, for when down is good or up is bad.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What the figure is made of, after the delta on the last line.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "badge": {
+            "name": "badge",
+            "required": false,
+            "type": {
+              "name": "{ variant: BadgeVariant; text: string; }"
+            },
+            "description": "A verdict beside the value, e.g. \"Safe to plant out\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "hero": {
+            "name": "hero",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The figure a page leads with: a raised fill, once per row of Stats.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One small inline chart of the same figure, under the hint; no controls.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StatProperties",
+              "fileName": "src/core/Stat/Stat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/core/Stat/Stat.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "A noun phrase in sentence case, no colon.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The figure, preformatted by the caller (\"1,350\"), or a node that draws it; omitted when nothing was counted.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "unit": {
+          "name": "unit",
+          "description": "Drawn small after the value, e.g. \"%\" or \"days\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "delta": {
+          "name": "delta",
+          "description": "What changed; `text` carries the sign and unit (\"+2.4 pts on last week\").",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ direction: StatDeltaDirection; text: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ direction: StatDeltaDirection; text: string; }"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "Whether the delta is good news, for when down is good or up is bad.",
+          "type": {
+            "required": false,
+            "raw": "\"good\" | \"bad\" | \"neutral\"",
+            "name": "enum",
+            "value": [
+              "good",
+              "bad",
+              "neutral"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"good\" | \"bad\" | \"neutral\""
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "What the figure is made of, after the delta on the last line.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "description": "A verdict beside the value, e.g. \"Safe to plant out\".",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ variant: BadgeVariant; text: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ variant: BadgeVariant; text: string; }"
+            }
+          }
+        },
+        "hero": {
+          "name": "hero",
+          "description": "The figure a page leads with: a raised fill, once per row of Stats.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "One small inline chart of the same figure, under the hint; no controls.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}
